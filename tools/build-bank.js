@@ -80,7 +80,7 @@ function about(x) {
   const p = 10 ** (Math.floor(Math.log10(x)) - 1);
   return (Math.round(x / p) * p).toLocaleString('en-US');
 }
-const fmt = (v, unit) => `${v.toLocaleString('en-US', { maximumSignificantDigits: 3 })} ${unit}`;
+const { usAmount } = require('./units.js');
 
 // ------------------------------------------------------------------ check: is that right?
 const COUNTABLES = Object.keys(Scenes.COUNTABLE);
@@ -201,7 +201,7 @@ function makeSense(level) {
     const say = claim === 'same' ? `${cap(first.name)} is as ${word} as ${second.name}!` : `${cap(small.name)} is ${cmp} than ${big.name}!`;
     const times = about(ratio);
     const why = `That's silly! ${cap(big.name)} is much ${cmp} than ${small.name}${dim === 'kg' ? `: as heavy as about ${times} of them` : `: about ${times} times as big`}.`
-      + (level === 'big' ? ` ${cap(big.name)}: about ${fmt(big[dim], dim)}. ${cap(small.name)}: about ${fmt(small[dim], dim)}.` : '');
+      + (level === 'big' ? ` ${cap(big.name)}: ${usAmount(big[dim], dim)}. ${cap(small.name)}: ${usAmount(small[dim], dim)}.` : '');
     // Two pictures: the one that makes sense, and the one the robot described.
     const sensible = { big: big.id, small: small.id, as: 'sense' };
     const silly = { big: big.id, small: small.id, as: claim };

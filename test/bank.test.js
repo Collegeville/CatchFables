@@ -127,3 +127,15 @@ test('extending the bank never changes a puzzle that already exists', { skip: !e
 test('the vendored core matches its VERSION', () => {
   assert.equal(Fables.VERSION, readFileSync(join(ROOT, 'fables-core', 'VERSION'), 'utf8').trim());
 });
+
+test('players see pounds and ounces, feet and inches, never kilograms or meters', () => {
+  const { usAmount } = require('../tools/units.js');
+  assert.equal(usAmount(300, 'kg'), 'about 660 pounds');
+  assert.equal(usAmount(0.06, 'kg'), 'about 2 ounces');
+  assert.equal(usAmount(2.2, 'm'), 'about 7 feet 3 inches');
+  assert.equal(usAmount(0.18, 'm'), 'about 7 inches');
+  for (const { p, l, d } of everyLevel) {
+    const text = [d.say, d.ask, d.why, d.hint].filter(Boolean).join(' ');
+    assert.doesNotMatch(text, /\d\s*(kg|g|m|cm|km)\b|kilogram|meter|metre/i, `${p.id} ${l}`);
+  }
+});

@@ -84,10 +84,11 @@ if (sizes) {
     source(f, it, it.source);
   }
   const pairs = dim => { let n = 0; const t = sizes.things.filter(x => x[dim]); for (let i = 0; i < t.length; i++) for (let j = i + 1; j < t.length; j++) if (Math.max(t[i][dim], t[j][dim]) / Math.min(t[i][dim], t[j][dim]) >= sizes.min_ratio) n++; return n; };
-  const fmt = (v, unit) => v === null ? '—' : `${v.toLocaleString('en-US', { maximumSignificantDigits: 3 })} ${unit}`;
+  const { usAmount } = require('./units.js'); // players see pounds and feet; the sources give kg and m
+  const fmt = (v, unit) => v === null ? '—' : `${usAmount(v, unit)}<br><small>${v.toLocaleString('en-US', { maximumSignificantDigits: 3 })} ${unit}</small>`;
   counts.push(`Does that make sense: ${sizes.things.length} things (${byLevel(sizes.things)}); ${pairs('kg')} weight pairs and ${pairs('m')} size pairs at least ${sizes.min_ratio} times apart`);
   sections.push(head('Does that make sense? (data/sizes.json)', sizes, `<p>Pairs usable (at least ${sizes.min_ratio}× apart): <b>${pairs('kg')}</b> by weight, <b>${pairs('m')}</b> by size.</p>`) +
-    table(['Thing', 'Level', 'Weight', 'Size (longest side)', 'Source'], [...sizes.things].sort((a, b) => (a.kg ?? a.m) - (b.kg ?? b.m)).map(x =>
+    table(['Thing', 'Level', 'Weight (as players see it, then as sourced)', 'Size, longest side (as players see it, then as sourced)', 'Source'], [...sizes.things].sort((a, b) => (a.kg ?? a.m) - (b.kg ?? b.m)).map(x =>
       `<tr><td>${esc(x.name)}</td><td>${lvl(x.level)}</td><td class="num">${fmt(x.kg, 'kg')}</td><td class="num">${fmt(x.m, 'm')}</td><td>${src(x.source)}</td></tr>`)));
 }
 

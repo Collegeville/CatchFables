@@ -166,7 +166,7 @@ window.CATCHFABLES_BANK = {
       "answer": 0,
       "say": "A blue whale is as heavy as a big dog!",
       "ask": "Which picture makes sense?",
-      "why": "That's silly! A blue whale is much heavier than a big dog: as heavy as about 4,000 of them. A blue whale: about 120,000 kg. A big dog: about 30 kg."
+      "why": "That's silly! A blue whale is much heavier than a big dog: as heavy as about 4,000 of them. A blue whale: about 130 tons. A big dog: about 66 pounds."
      }
     },
     {
@@ -228,7 +228,7 @@ window.CATCHFABLES_BANK = {
       "answer": 1,
       "say": "A mouse is heavier than a watermelon!",
       "ask": "Which picture makes sense?",
-      "why": "That's silly! A watermelon is much heavier than a mouse: as heavy as about 400 of them. A watermelon: about 8 kg. A mouse: about 0.02 kg."
+      "why": "That's silly! A watermelon is much heavier than a mouse: as heavy as about 400 of them. A watermelon: about 18 pounds. A mouse: less than an ounce."
      }
     },
     {
@@ -290,7 +290,7 @@ window.CATCHFABLES_BANK = {
       "answer": 0,
       "say": "A bear is heavier than the Eiffel Tower!",
       "ask": "Which picture makes sense?",
-      "why": "That's silly! The Eiffel Tower is much heavier than a bear: as heavy as about 34,000 of them. The Eiffel Tower: about 10,100,000 kg. A bear: about 300 kg."
+      "why": "That's silly! The Eiffel Tower is much heavier than a bear: as heavy as about 34,000 of them. The Eiffel Tower: about 11,000 tons. A bear: about 660 pounds."
      }
     }
    ],
@@ -683,7 +683,7 @@ window.CATCHFABLES_BANK = {
       "answer": 0,
       "say": "A giraffe is bigger than a giant redwood tree!",
       "ask": "Which picture makes sense?",
-      "why": "That's silly! A giant redwood tree is much bigger than a giraffe: about 20 times as big. A giant redwood tree: about 100 m. A giraffe: about 5 m."
+      "why": "That's silly! A giant redwood tree is much bigger than a giraffe: about 20 times as big. A giant redwood tree: about 330 feet. A giraffe: about 16 feet."
      }
     },
     {
@@ -745,7 +745,7 @@ window.CATCHFABLES_BANK = {
       "answer": 1,
       "say": "A passenger jet is as heavy as a horse!",
       "ask": "Which picture makes sense?",
-      "why": "That's silly! A passenger jet is much heavier than a horse: as heavy as about 82 of them. A passenger jet: about 41,000 kg. A horse: about 500 kg."
+      "why": "That's silly! A passenger jet is much heavier than a horse: as heavy as about 82 of them. A passenger jet: about 45 tons. A horse: about 1,100 pounds."
      }
     },
     {
@@ -807,7 +807,7 @@ window.CATCHFABLES_BANK = {
       "answer": 0,
       "say": "A horse is bigger than the Eiffel Tower!",
       "ask": "Which picture makes sense?",
-      "why": "That's silly! The Eiffel Tower is much bigger than a horse: about 140 times as big. The Eiffel Tower: about 330 m. A horse: about 2.4 m."
+      "why": "That's silly! The Eiffel Tower is much bigger than a horse: about 140 times as big. The Eiffel Tower: about 1,100 feet. A horse: about 7 feet 10 inches."
      }
     }
    ],
@@ -907,7 +907,7 @@ window.CATCHFABLES_BANK = {
       "answer": 0,
       "say": "An elephant is as heavy as a horse!",
       "ask": "Which picture makes sense?",
-      "why": "That's silly! An elephant is much heavier than a horse: as heavy as about 12 of them. An elephant: about 6,000 kg. A horse: about 500 kg."
+      "why": "That's silly! An elephant is much heavier than a horse: as heavy as about 12 of them. An elephant: about 6.6 tons. A horse: about 1,100 pounds."
      }
     },
     {
@@ -1140,7 +1140,7 @@ window.CATCHFABLES_BANK = {
       "answer": 0,
       "say": "A cat is heavier than a horse!",
       "ask": "Which picture makes sense?",
-      "why": "That's silly! A horse is much heavier than a cat: as heavy as about 110 of them. A horse: about 500 kg. A cat: about 4.5 kg."
+      "why": "That's silly! A horse is much heavier than a cat: as heavy as about 110 of them. A horse: about 1,100 pounds. A cat: about 10 pounds."
      }
     },
     {
@@ -1202,7 +1202,7 @@ window.CATCHFABLES_BANK = {
       "answer": 1,
       "say": "A hummingbird is heavier than a cat!",
       "ask": "Which picture makes sense?",
-      "why": "That's silly! A cat is much heavier than a hummingbird: as heavy as about 1,100 of them. A cat: about 4.5 kg. A hummingbird: about 0.004 kg."
+      "why": "That's silly! A cat is much heavier than a hummingbird: as heavy as about 1,100 of them. A cat: about 10 pounds. A hummingbird: less than an ounce."
      }
     },
     {
@@ -1264,7 +1264,7 @@ window.CATCHFABLES_BANK = {
       "answer": 0,
       "say": "A cow is as heavy as a blue whale!",
       "ask": "Which picture makes sense?",
-      "why": "That's silly! A blue whale is much heavier than a cow: as heavy as about 170 of them. A blue whale: about 120,000 kg. A cow: about 700 kg."
+      "why": "That's silly! A blue whale is much heavier than a cow: as heavy as about 170 of them. A blue whale: about 130 tons. A cow: about 1,500 pounds."
      }
     }
    ],
@@ -1815,7 +1815,7 @@ window.CATCHFABLES_BANK = {
       "answer": 0,
       "say": "A watermelon is heavier than a passenger jet!",
       "ask": "Which picture makes sense?",
-      "why": "That's silly! A passenger jet is much heavier than a watermelon: as heavy as about 5,100 of them. A passenger jet: about 41,000 kg. A watermelon: about 8 kg."
+      "why": "That's silly! A passenger jet is much heavier than a watermelon: as heavy as about 5,100 of them. A passenger jet: about 45 tons. A watermelon: about 18 pounds."
      }
     },
     {
@@ -2047,7 +2047,7 @@ window.CATCHFABLES_BANK = {
       "answer": 0,
       "say": "A hippo is as heavy as a basketball!",
       "ask": "Which picture makes sense?",
-      "why": "That's silly! A hippo is much heavier than a basketball: as heavy as about 2,300 of them. A hippo: about 1,400 kg. A basketball: about 0.6 kg."
+      "why": "That's silly! A hippo is much heavier than a basketball: as heavy as about 2,300 of them. A hippo: about 3,100 pounds. A basketball: about 1 pound."
      }
     },
     {
@@ -2109,7 +2109,7 @@ window.CATCHFABLES_BANK = {
       "answer": 1,
       "say": "A koala is heavier than a passenger jet!",
       "ask": "Which picture makes sense?",
-      "why": "That's silly! A passenger jet is much heavier than a koala: as heavy as about 4,100 of them. A passenger jet: about 41,000 kg. A koala: about 10 kg."
+      "why": "That's silly! A passenger jet is much heavier than a koala: as heavy as about 4,100 of them. A passenger jet: about 45 tons. A koala: about 22 pounds."
      }
     },
     {
@@ -2171,7 +2171,7 @@ window.CATCHFABLES_BANK = {
       "answer": 1,
       "say": "A bowling ball is bigger than a cow!",
       "ask": "Which picture makes sense?",
-      "why": "That's silly! A cow is much bigger than a bowling ball: about 11 times as big. A cow: about 2.4 m. A bowling ball: about 0.22 m."
+      "why": "That's silly! A cow is much bigger than a bowling ball: about 11 times as big. A cow: about 7 feet 10 inches. A bowling ball: about 9 inches."
      }
     }
    ],
@@ -2698,7 +2698,7 @@ window.CATCHFABLES_BANK = {
       "answer": 1,
       "say": "A hummingbird is bigger than the Eiffel Tower!",
       "ask": "Which picture makes sense?",
-      "why": "That's silly! The Eiffel Tower is much bigger than a hummingbird: about 3,700 times as big. The Eiffel Tower: about 330 m. A hummingbird: about 0.09 m."
+      "why": "That's silly! The Eiffel Tower is much bigger than a hummingbird: about 3,700 times as big. The Eiffel Tower: about 1,100 feet. A hummingbird: about 4 inches."
      }
     },
     {
@@ -2931,7 +2931,7 @@ window.CATCHFABLES_BANK = {
       "answer": 1,
       "say": "A bear is bigger than a passenger jet!",
       "ask": "Which picture makes sense?",
-      "why": "That's silly! A passenger jet is much bigger than a bear: about 18 times as big. A passenger jet: about 39.5 m. A bear: about 2.2 m."
+      "why": "That's silly! A passenger jet is much bigger than a bear: about 18 times as big. A passenger jet: about 130 feet. A bear: about 7 feet 3 inches."
      }
     },
     {
@@ -2993,7 +2993,7 @@ window.CATCHFABLES_BANK = {
       "answer": 1,
       "say": "A ladybug is bigger than an ostrich!",
       "ask": "Which picture makes sense?",
-      "why": "That's silly! An ostrich is much bigger than a ladybug: about 310 times as big. An ostrich: about 2.2 m. A ladybug: about 0.007 m."
+      "why": "That's silly! An ostrich is much bigger than a ladybug: about 310 times as big. An ostrich: about 7 feet 3 inches. A ladybug: less than an inch."
      }
     },
     {
@@ -3055,7 +3055,7 @@ window.CATCHFABLES_BANK = {
       "answer": 1,
       "say": "A rabbit is as big as an elephant!",
       "ask": "Which picture makes sense?",
-      "why": "That's silly! An elephant is much bigger than a rabbit: about 15 times as big. An elephant: about 6 m. A rabbit: about 0.4 m."
+      "why": "That's silly! An elephant is much bigger than a rabbit: about 15 times as big. An elephant: about 20 feet. A rabbit: about 16 inches."
      }
     }
    ],
@@ -3354,7 +3354,7 @@ window.CATCHFABLES_BANK = {
       "answer": 0,
       "say": "A rabbit is bigger than a giraffe!",
       "ask": "Which picture makes sense?",
-      "why": "That's silly! A giraffe is much bigger than a rabbit: about 13 times as big. A giraffe: about 5 m. A rabbit: about 0.4 m."
+      "why": "That's silly! A giraffe is much bigger than a rabbit: about 13 times as big. A giraffe: about 16 feet. A rabbit: about 16 inches."
      }
     },
     {
@@ -3416,7 +3416,7 @@ window.CATCHFABLES_BANK = {
       "answer": 0,
       "say": "A cat is heavier than an ostrich!",
       "ask": "Which picture makes sense?",
-      "why": "That's silly! An ostrich is much heavier than a cat: as heavy as about 27 of them. An ostrich: about 120 kg. A cat: about 4.5 kg."
+      "why": "That's silly! An ostrich is much heavier than a cat: as heavy as about 27 of them. An ostrich: about 260 pounds. A cat: about 10 pounds."
      }
     },
     {
@@ -3478,7 +3478,7 @@ window.CATCHFABLES_BANK = {
       "answer": 1,
       "say": "A giraffe is as heavy as the Eiffel Tower!",
       "ask": "Which picture makes sense?",
-      "why": "That's silly! The Eiffel Tower is much heavier than a giraffe: as heavy as about 10,000 of them. The Eiffel Tower: about 10,100,000 kg. A giraffe: about 1,000 kg."
+      "why": "That's silly! The Eiffel Tower is much heavier than a giraffe: as heavy as about 10,000 of them. The Eiffel Tower: about 11,000 tons. A giraffe: about 2,200 pounds."
      }
     }
    ],
@@ -3697,7 +3697,7 @@ window.CATCHFABLES_BANK = {
       "answer": 1,
       "say": "A cat is heavier than a giraffe!",
       "ask": "Which picture makes sense?",
-      "why": "That's silly! A giraffe is much heavier than a cat: as heavy as about 220 of them. A giraffe: about 1,000 kg. A cat: about 4.5 kg."
+      "why": "That's silly! A giraffe is much heavier than a cat: as heavy as about 220 of them. A giraffe: about 2,200 pounds. A cat: about 10 pounds."
      }
     },
     {
@@ -5231,7 +5231,7 @@ window.CATCHFABLES_BANK = {
     "answer": 0,
     "say": "An egg is heavier than a cow!",
     "ask": "Which picture makes sense?",
-    "why": "That's silly! A cow is much heavier than an egg: as heavy as about 13,000 of them. A cow: about 700 kg. An egg: about 0.056 kg."
+    "why": "That's silly! A cow is much heavier than an egg: as heavy as about 13,000 of them. A cow: about 1,500 pounds. An egg: about 2 ounces."
    },
    "serial": 52,
    "puzzleVersion": 1
@@ -5342,7 +5342,7 @@ window.CATCHFABLES_BANK = {
     "answer": 0,
     "say": "An ant is bigger than an ostrich!",
     "ask": "Which picture makes sense?",
-    "why": "That's silly! An ostrich is much bigger than an ant: about 440 times as big. An ostrich: about 2.2 m. An ant: about 0.005 m."
+    "why": "That's silly! An ostrich is much bigger than an ant: about 440 times as big. An ostrich: about 7 feet 3 inches. An ant: less than an inch."
    },
    "serial": 56,
    "puzzleVersion": 1
@@ -5452,7 +5452,7 @@ window.CATCHFABLES_BANK = {
     "answer": 0,
     "say": "A bowling ball is as heavy as a hummingbird!",
     "ask": "Which picture makes sense?",
-    "why": "That's silly! A bowling ball is much heavier than a hummingbird: as heavy as about 1,800 of them. A bowling ball: about 7 kg. A hummingbird: about 0.004 kg."
+    "why": "That's silly! A bowling ball is much heavier than a hummingbird: as heavy as about 1,800 of them. A bowling ball: about 15 pounds. A hummingbird: less than an ounce."
    },
    "serial": 60,
    "puzzleVersion": 1
@@ -5564,7 +5564,7 @@ window.CATCHFABLES_BANK = {
     "answer": 1,
     "say": "A ladybug is bigger than a bowling ball!",
     "ask": "Which picture makes sense?",
-    "why": "That's silly! A bowling ball is much bigger than a ladybug: about 31 times as big. A bowling ball: about 0.22 m. A ladybug: about 0.007 m."
+    "why": "That's silly! A bowling ball is much bigger than a ladybug: about 31 times as big. A bowling ball: about 9 inches. A ladybug: less than an inch."
    },
    "serial": 64,
    "puzzleVersion": 1
@@ -5675,7 +5675,7 @@ window.CATCHFABLES_BANK = {
     "answer": 0,
     "say": "The Eiffel Tower is as heavy as an ostrich!",
     "ask": "Which picture makes sense?",
-    "why": "That's silly! The Eiffel Tower is much heavier than an ostrich: as heavy as about 84,000 of them. The Eiffel Tower: about 10,100,000 kg. An ostrich: about 120 kg."
+    "why": "That's silly! The Eiffel Tower is much heavier than an ostrich: as heavy as about 84,000 of them. The Eiffel Tower: about 11,000 tons. An ostrich: about 260 pounds."
    },
    "serial": 68,
    "puzzleVersion": 1
@@ -5785,7 +5785,7 @@ window.CATCHFABLES_BANK = {
     "answer": 0,
     "say": "A bowling ball is as heavy as a cow!",
     "ask": "Which picture makes sense?",
-    "why": "That's silly! A cow is much heavier than a bowling ball: as heavy as about 100 of them. A cow: about 700 kg. A bowling ball: about 7 kg."
+    "why": "That's silly! A cow is much heavier than a bowling ball: as heavy as about 100 of them. A cow: about 1,500 pounds. A bowling ball: about 15 pounds."
    },
    "serial": 72,
    "puzzleVersion": 1
@@ -5896,7 +5896,7 @@ window.CATCHFABLES_BANK = {
     "answer": 0,
     "say": "An egg is heavier than a hippo!",
     "ask": "Which picture makes sense?",
-    "why": "That's silly! A hippo is much heavier than an egg: as heavy as about 25,000 of them. A hippo: about 1,400 kg. An egg: about 0.056 kg."
+    "why": "That's silly! A hippo is much heavier than an egg: as heavy as about 25,000 of them. A hippo: about 3,100 pounds. An egg: about 2 ounces."
    },
    "serial": 76,
    "puzzleVersion": 1
@@ -6005,7 +6005,7 @@ window.CATCHFABLES_BANK = {
     "answer": 1,
     "say": "An ostrich is heavier than a passenger jet!",
     "ask": "Which picture makes sense?",
-    "why": "That's silly! A passenger jet is much heavier than an ostrich: as heavy as about 340 of them. A passenger jet: about 41,000 kg. An ostrich: about 120 kg."
+    "why": "That's silly! A passenger jet is much heavier than an ostrich: as heavy as about 340 of them. A passenger jet: about 45 tons. An ostrich: about 260 pounds."
    },
    "serial": 80,
    "puzzleVersion": 1
@@ -6117,7 +6117,7 @@ window.CATCHFABLES_BANK = {
     "answer": 1,
     "say": "A car is bigger than the Eiffel Tower!",
     "ask": "Which picture makes sense?",
-    "why": "That's silly! The Eiffel Tower is much bigger than a car: about 73 times as big. The Eiffel Tower: about 330 m. A car: about 4.5 m."
+    "why": "That's silly! The Eiffel Tower is much bigger than a car: about 73 times as big. The Eiffel Tower: about 1,100 feet. A car: about 15 feet."
    },
    "serial": 84,
    "puzzleVersion": 1
@@ -6205,7 +6205,7 @@ window.CATCHFABLES_BANK = {
     "answer": 0,
     "say": "A giraffe is as heavy as a basketball!",
     "ask": "Which picture makes sense?",
-    "why": "That's silly! A giraffe is much heavier than a basketball: as heavy as about 1,700 of them. A giraffe: about 1,000 kg. A basketball: about 0.6 kg."
+    "why": "That's silly! A giraffe is much heavier than a basketball: as heavy as about 1,700 of them. A giraffe: about 2,200 pounds. A basketball: about 1 pound."
    },
    "serial": 87,
    "puzzleVersion": 1
@@ -6291,7 +6291,7 @@ window.CATCHFABLES_BANK = {
     "answer": 0,
     "say": "A hippo is as heavy as an ostrich!",
     "ask": "Which picture makes sense?",
-    "why": "That's silly! A hippo is much heavier than an ostrich: as heavy as about 12 of them. A hippo: about 1,400 kg. An ostrich: about 120 kg."
+    "why": "That's silly! A hippo is much heavier than an ostrich: as heavy as about 12 of them. A hippo: about 3,100 pounds. An ostrich: about 260 pounds."
    },
    "serial": 90,
    "puzzleVersion": 1
@@ -6376,7 +6376,7 @@ window.CATCHFABLES_BANK = {
     "answer": 0,
     "say": "An elephant is as big as a cat!",
     "ask": "Which picture makes sense?",
-    "why": "That's silly! An elephant is much bigger than a cat: about 12 times as big. An elephant: about 6 m. A cat: about 0.5 m."
+    "why": "That's silly! An elephant is much bigger than a cat: about 12 times as big. An elephant: about 20 feet. A cat: about 20 inches."
    },
    "serial": 93,
    "puzzleVersion": 1
@@ -6461,7 +6461,7 @@ window.CATCHFABLES_BANK = {
     "answer": 1,
     "say": "A bear is as heavy as an elephant!",
     "ask": "Which picture makes sense?",
-    "why": "That's silly! An elephant is much heavier than a bear: as heavy as about 20 of them. An elephant: about 6,000 kg. A bear: about 300 kg."
+    "why": "That's silly! An elephant is much heavier than a bear: as heavy as about 20 of them. An elephant: about 6.6 tons. A bear: about 660 pounds."
    },
    "serial": 96,
    "puzzleVersion": 1
@@ -6549,7 +6549,7 @@ window.CATCHFABLES_BANK = {
     "answer": 1,
     "say": "A koala is heavier than a hippo!",
     "ask": "Which picture makes sense?",
-    "why": "That's silly! A hippo is much heavier than a koala: as heavy as about 140 of them. A hippo: about 1,400 kg. A koala: about 10 kg."
+    "why": "That's silly! A hippo is much heavier than a koala: as heavy as about 140 of them. A hippo: about 3,100 pounds. A koala: about 22 pounds."
    },
    "serial": 99,
    "puzzleVersion": 1
