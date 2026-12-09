@@ -1,0 +1,19 @@
+{
+  "name": "catchfables",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CatchFables: a daily puzzle for children: catch the robot's mistakes",
+  "license": "MIT",
+  "author": "Michael A. Heroux",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "bank": "node tools/build-bank.js",
+    "data": "node tools/review-data.js",
+    "sources": "node tools/check-sources.js",
+    "site": "node tools/build-site.js",
+    "icon": "node ../FablesCore/tools/make-icon.js icon.json"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

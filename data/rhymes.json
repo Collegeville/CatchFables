@@ -1,0 +1,39 @@
+{
+  "about": "Rhymes for 'Is that right?'. Words in the same family rhyme; words from different families don't. Early reader families are spelled alike. Big kid families rhyme with different spellings, and the lookalikes are pairs that are spelled alike but don't rhyme, the mistake a robot makes when it looks at letters instead of sounds.",
+  "review": "reviewed",
+  "reviewed_by": "Michael A. Heroux, 2026-12-08",
+  "early": [
+    ["cat", "hat", "bat", "mat", "rat"],
+    ["dog", "log", "frog", "fog"],
+    ["sun", "run", "bun", "fun"],
+    ["cake", "lake", "snake", "rake"],
+    ["night", "light", "kite", "bite"],
+    ["sock", "rock", "clock", "block"],
+    ["ring", "king", "sing", "swing"],
+    ["ball", "wall", "tall", "fall"],
+    ["bee", "tree", "three", "see"],
+    ["bed", "red", "sled", "head"]
+  ],
+  "big": [
+    ["blue", "shoe", "two", "zoo", "new"],
+    ["eight", "plate", "great", "wait", "late"],
+    ["bear", "chair", "pear", "where", "hair"],
+    ["night", "kite", "bright", "white", "write"],
+    ["boat", "note", "coat", "goat", "wrote"],
+    ["sky", "pie", "eye", "high", "fly"],
+    ["toe", "snow", "go", "slow", "though"],
+    ["four", "door", "more", "pour", "roar"]
+  ],
+  "lookalikes": [
+    ["bear", "ear"],
+    ["home", "come"],
+    ["cow", "snow"],
+    ["good", "food"],
+    ["word", "sword"],
+    ["four", "hour"],
+    ["great", "treat"],
+    ["love", "move"],
+    ["paid", "said"],
+    ["pint", "mint"]
+  ]
+}
