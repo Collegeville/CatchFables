@@ -1,7 +1,7 @@
 {
   "about": "Does that make sense? Everyday things with rough real sizes. The robot says something like 'A cat is as heavy as a car', and the child taps the picture that makes sense. Values are rough typical sizes in kilograms (weight) and meters (length or height: the longest side). A thing can leave a value out (null). The game uses a pair only when the two values differ by at least 10 times, so the answer is never close. Every entry names a source; 'says' is a short excerpt from that page (tools/check-sources.js confirms it is still there).",
-  "review": "draft",
-  "reviewed_by": null,
+  "review": "reviewed",
+  "reviewed_by": "Michael A. Heroux, 2026-12-08",
   "min_ratio": 10,
   "things": [
     { "id": "ant", "name": "an ant", "level": "early", "kg": null, "m": 0.005,

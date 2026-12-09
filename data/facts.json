@@ -1,7 +1,7 @@
 {
   "about": "Real or made-up? The robot says a short fact and the child taps Real or Made-up. Real facts are true; made-up ones are common myths or mix-ups, written to sound just as sure. Every entry names a source, and 'says' is a short excerpt from that page that backs up the answer (tools/check-sources.js confirms each excerpt is still on its page). Kid-safe topics only.",
-  "review": "draft",
-  "reviewed_by": null,
+  "review": "reviewed",
+  "reviewed_by": "Michael A. Heroux, 2026-12-08",
   "topics": ["animals", "space", "food", "body", "weather", "places"],
   "facts": [
     { "id": "octopus-hearts", "level": "early", "topic": "animals", "text": "An octopus has three hearts.", "real": true,
