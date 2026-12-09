@@ -3,7 +3,7 @@
 'use strict';
 const { writeFileSync } = require('node:fs');
 const { join } = require('node:path');
-const ROBOTS = require('../robots.js');
+const { ROBOTS } = require('../fables-core/kids/robots.js');
 const Scenes = require('../art/scenes.js');
 const Panels = require('../art/panels.js');
 const Boards = require('../art/boards.js');

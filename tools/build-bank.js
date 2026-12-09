@@ -17,7 +17,7 @@
 const { readFileSync, writeFileSync } = require('node:fs');
 const { join } = require('node:path');
 const Fables = require('../fables-core/fables.js');
-const ROBOTS = require('../robots.js');
+const { ROBOTS } = require('../fables-core/kids/robots.js');
 const Things = require('../art/things.js');
 const Scenes = require('../art/scenes.js');
 

@@ -9,7 +9,7 @@ const { siteBuilder } = require('../fables-core/build-site.js');
 module.exports = siteBuilder({
   root: join(__dirname, '..'),
   bank: 'CATCHFABLES_BANK',
-  files: ['index.html', 'game.js', 'game.css', 'robots.js', 'kids', 'art', 'audio', 'grown-ups.html', 'fables-core', 'icons'],
+  files: ['index.html', 'game.js', 'game.css', 'art', 'audio', 'grown-ups.html', 'fables-core', 'icons'],
 });
 
 if (require.main === module) {
