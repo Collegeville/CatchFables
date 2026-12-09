@@ -3,416 +3,17 @@ window.CATCHFABLES_BANK = {
  "game": "CatchFables",
  "seed": 20261208,
  "generator": "build-bank.js v1",
- "firstDay": "2026-12-14",
+ "firstDay": "2026-12-10",
  "daily": [
   {
    "id": "catch-d-0001",
-   "date": "2026-12-14",
-   "difficulty": 1,
-   "capstone": false,
-   "title": "Is it right?",
-   "parts": [
-    {
-     "id": "catch-d-0001a",
-     "label": "Is it right?",
-     "concept": "check",
-     "kind": "check",
-     "robot": 0,
-     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
-     "early": {
-      "sub": "count",
-      "item": "apple",
-      "n": 6,
-      "claim": 5,
-      "say": "I count 5 apples!",
-      "ask": "Is {R} right?",
-      "why": "Count again: there are 6 apples, not 5. {R} missed one.",
-      "right": false
-     },
-     "big": {
-      "sub": "grid",
-      "item": "fish",
-      "rows": 4,
-      "cols": 5,
-      "claim": 20,
-      "say": "There are 4 rows of 5 fish. That's 20 fish in all!",
-      "ask": "Is {R} right?",
-      "why": "Yes! 4 rows of 5 is 4 × 5 = 20.",
-      "right": true
-     }
-    },
-    {
-     "id": "catch-d-0001b",
-     "label": "Is it right?",
-     "concept": "check",
-     "kind": "check",
-     "robot": 1,
-     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
-     "early": {
-      "sub": "add",
-      "a": 2,
-      "b": 1,
-      "claim": 2,
-      "say": "2 + 1 = 2!",
-      "ask": "Is {R} right?",
-      "why": "Count the dots: 2 and 1 more make 3, not 2.",
-      "right": false
-     },
-     "big": {
-      "sub": "packs",
-      "packs": 3,
-      "each": 4,
-      "claim": 7,
-      "say": "3 packs with 4 stickers in each make 7 stickers!",
-      "ask": "Is {R} right?",
-      "why": "3 packs of 4 is 3 × 4 = 12. {R} added instead of multiplying.",
-      "right": false
-     }
-    },
-    {
-     "id": "catch-d-0001c",
-     "label": "Is it right?",
-     "concept": "check",
-     "kind": "check",
-     "robot": 2,
-     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
-     "early": {
-      "sub": "compare",
-      "x": 4,
-      "y": 9,
-      "say": "4 is bigger than 9!",
-      "ask": "Is {R} right?",
-      "why": "Oops! 9 is bigger than 4. {R} mixed up bigger and smaller.",
-      "right": false
-     },
-     "big": {
-      "sub": "time",
-      "start": "2:30",
-      "length": 30,
-      "claim": "2:00",
-      "say": "A show starts at 2:30 and lasts 30 minutes. It ends at 2:00!",
-      "ask": "Is {R} right?",
-      "why": "2:30 plus 30 minutes is 3:00, not 2:00. {R} forgot that 60 minutes make a new hour.",
-      "right": false
-     }
-    }
-   ],
-   "serial": 1,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "catch-d-0002",
-   "date": "2026-12-15",
-   "difficulty": 1.5,
-   "capstone": false,
-   "title": "Makes sense?",
-   "parts": [
-    {
-     "id": "catch-d-0002a",
-     "label": "Makes sense?",
-     "concept": "sense",
-     "kind": "sense",
-     "robot": 3,
-     "moral": "If it sounds silly, stop and think about what you already know.",
-     "early": {
-      "dim": "kg",
-      "claim": "same",
-      "big": "cow",
-      "small": "dog",
-      "names": {
-       "cow": "a cow",
-       "dog": "a big dog"
-      },
-      "ratio": 23.33,
-      "panels": [
-       {
-        "big": "cow",
-        "small": "dog",
-        "as": "same"
-       },
-       {
-        "big": "cow",
-        "small": "dog",
-        "as": "sense"
-       }
-      ],
-      "answer": 1,
-      "say": "A big dog is as heavy as a cow!",
-      "ask": "Which picture makes sense?",
-      "why": "That's silly! A cow is much heavier than a big dog: as heavy as about 23 of them."
-     },
-     "big": {
-      "dim": "kg",
-      "claim": "same",
-      "big": "blue-whale",
-      "small": "dog",
-      "names": {
-       "blue-whale": "a blue whale",
-       "dog": "a big dog"
-      },
-      "ratio": 4000,
-      "panels": [
-       {
-        "big": "blue-whale",
-        "small": "dog",
-        "as": "sense"
-       },
-       {
-        "big": "blue-whale",
-        "small": "dog",
-        "as": "same"
-       }
-      ],
-      "answer": 0,
-      "say": "A blue whale is as heavy as a big dog!",
-      "ask": "Which picture makes sense?",
-      "why": "That's silly! A blue whale is much heavier than a big dog: as heavy as about 4,000 of them. A blue whale: about 130 tons. A big dog: about 66 pounds."
-     }
-    },
-    {
-     "id": "catch-d-0002b",
-     "label": "Makes sense?",
-     "concept": "sense",
-     "kind": "sense",
-     "robot": 0,
-     "moral": "If it sounds silly, stop and think about what you already know.",
-     "early": {
-      "dim": "m",
-      "claim": "same",
-      "big": "pencil",
-      "small": "ant",
-      "names": {
-       "pencil": "a pencil",
-       "ant": "an ant"
-      },
-      "ratio": 38,
-      "panels": [
-       {
-        "big": "pencil",
-        "small": "ant",
-        "as": "sense"
-       },
-       {
-        "big": "pencil",
-        "small": "ant",
-        "as": "same"
-       }
-      ],
-      "answer": 0,
-      "say": "A pencil is as big as an ant!",
-      "ask": "Which picture makes sense?",
-      "why": "That's silly! A pencil is much bigger than an ant: about 38 times as big."
-     },
-     "big": {
-      "dim": "kg",
-      "claim": "reverse",
-      "big": "watermelon",
-      "small": "mouse",
-      "names": {
-       "watermelon": "a watermelon",
-       "mouse": "a mouse"
-      },
-      "ratio": 400,
-      "panels": [
-       {
-        "big": "watermelon",
-        "small": "mouse",
-        "as": "reverse"
-       },
-       {
-        "big": "watermelon",
-        "small": "mouse",
-        "as": "sense"
-       }
-      ],
-      "answer": 1,
-      "say": "A mouse is heavier than a watermelon!",
-      "ask": "Which picture makes sense?",
-      "why": "That's silly! A watermelon is much heavier than a mouse: as heavy as about 400 of them. A watermelon: about 18 pounds. A mouse: less than an ounce."
-     }
-    },
-    {
-     "id": "catch-d-0002c",
-     "label": "Makes sense?",
-     "concept": "sense",
-     "kind": "sense",
-     "robot": 1,
-     "moral": "If it sounds silly, stop and think about what you already know.",
-     "early": {
-      "dim": "kg",
-      "claim": "same",
-      "big": "car",
-      "small": "egg",
-      "names": {
-       "car": "a car",
-       "egg": "an egg"
-      },
-      "ratio": 25000,
-      "panels": [
-       {
-        "big": "car",
-        "small": "egg",
-        "as": "same"
-       },
-       {
-        "big": "car",
-        "small": "egg",
-        "as": "sense"
-       }
-      ],
-      "answer": 1,
-      "say": "A car is as heavy as an egg!",
-      "ask": "Which picture makes sense?",
-      "why": "That's silly! A car is much heavier than an egg: as heavy as about 25,000 of them."
-     },
-     "big": {
-      "dim": "kg",
-      "claim": "reverse",
-      "big": "eiffel-tower",
-      "small": "bear",
-      "names": {
-       "eiffel-tower": "the Eiffel Tower",
-       "bear": "a bear"
-      },
-      "ratio": 33666.67,
-      "panels": [
-       {
-        "big": "eiffel-tower",
-        "small": "bear",
-        "as": "sense"
-       },
-       {
-        "big": "eiffel-tower",
-        "small": "bear",
-        "as": "reverse"
-       }
-      ],
-      "answer": 0,
-      "say": "A bear is heavier than the Eiffel Tower!",
-      "ask": "Which picture makes sense?",
-      "why": "That's silly! The Eiffel Tower is much heavier than a bear: as heavy as about 34,000 of them. The Eiffel Tower: about 11,000 tons. A bear: about 660 pounds."
-     }
-    }
-   ],
-   "serial": 2,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "catch-d-0003",
-   "date": "2026-12-16",
-   "difficulty": 2,
-   "capstone": false,
-   "title": "Real or made-up?",
-   "parts": [
-    {
-     "id": "catch-d-0003a",
-     "label": "Real or made-up?",
-     "concept": "real",
-     "kind": "real",
-     "robot": 2,
-     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
-     "early": {
-      "fact": "whale-fish",
-      "real": false,
-      "say": "A whale is a kind of fish.",
-      "ask": "Is that real, or made-up?",
-      "why": "Made-up! Whales live in the sea, but they breathe air. They are mammals, like you.",
-      "source": {
-       "name": "San Diego Zoo: Whale",
-       "url": "https://animals.sandiegozoo.org/animals/whale",
-       "says": "Toothed whales have one blowhole"
-      }
-     },
-     "big": {
-      "fact": "atacama-dry",
-      "real": true,
-      "say": "The Atacama Desert in Chile is one of the driest places on Earth.",
-      "ask": "Is that real, or made-up?",
-      "why": "It's real! Some parts of the Atacama get almost no rain.",
-      "source": {
-       "name": "Wikipedia: Atacama Desert",
-       "url": "https://en.wikipedia.org/wiki/Atacama_Desert",
-       "says": "driest nonpolar desert in the world"
-      }
-     }
-    },
-    {
-     "id": "catch-d-0003b",
-     "label": "Real or made-up?",
-     "concept": "real",
-     "kind": "real",
-     "robot": 3,
-     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
-     "early": {
-      "fact": "antarctica-cold",
-      "real": true,
-      "say": "Antarctica is the coldest place on Earth.",
-      "ask": "Is that real, or made-up?",
-      "why": "It's real! Antarctica, at the bottom of the world, is the coldest continent.",
-      "source": {
-       "name": "Wikipedia: Antarctica",
-       "url": "https://en.wikipedia.org/wiki/Antarctica",
-       "says": "Antarctica is the coldest, driest, and windiest continent"
-      }
-     },
-     "big": {
-      "fact": "brain-ten-percent",
-      "real": false,
-      "say": "People only use ten percent of their brains.",
-      "ask": "Is that real, or made-up?",
-      "why": "Made-up! Scientists say we use all of our brain, just different parts for different jobs.",
-      "source": {
-       "name": "Scientific American: Do people only use 10 percent of their brains?",
-       "url": "https://www.scientificamerican.com/article/do-people-only-use-10-percent-of-their-brains/",
-       "says": "is so wrong it is almost laughable"
-      }
-     }
-    },
-    {
-     "id": "catch-d-0003c",
-     "label": "Real or made-up?",
-     "concept": "real",
-     "kind": "real",
-     "robot": 0,
-     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
-     "early": {
-      "fact": "moon-no-air",
-      "real": true,
-      "say": "There is no air to breathe on the Moon.",
-      "ask": "Is that real, or made-up?",
-      "why": "It's real! The Moon has almost no air. Astronauts bring their own in their space suits.",
-      "source": {
-       "name": "Wikipedia: Atmosphere of the Moon",
-       "url": "https://en.wikipedia.org/wiki/Atmosphere_of_the_Moon",
-       "says": "the Moon is considered to be surrounded by vacuum"
-      }
-     },
-     "big": {
-      "fact": "venus-shortest-day",
-      "real": false,
-      "say": "Venus has the shortest day of all the planets.",
-      "ask": "Is that real, or made-up?",
-      "why": "Made-up! Venus has the longest day. Jupiter's day is the shortest, about 10 hours.",
-      "source": {
-       "name": "NASA Space Place: How long is a day?",
-       "url": "https://spaceplace.nasa.gov/days/en/",
-       "says": "Venus 5,832 hours"
-      }
-     }
-    }
-   ],
-   "serial": 3,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "catch-d-0004",
-   "date": "2026-12-17",
+   "date": "2026-12-10",
    "difficulty": 2.5,
    "capstone": false,
    "title": "Spot the made-up picture",
    "parts": [
     {
-     "id": "catch-d-0004a",
+     "id": "catch-d-0001a",
      "label": "Spot the made-up picture",
      "concept": "picture",
      "kind": "picture",
@@ -448,7 +49,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0004b",
+     "id": "catch-d-0001b",
      "label": "Spot the made-up picture",
      "concept": "picture",
      "kind": "picture",
@@ -485,7 +86,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0004c",
+     "id": "catch-d-0001c",
      "label": "Spot the made-up picture",
      "concept": "picture",
      "kind": "picture",
@@ -521,18 +122,18 @@ window.CATCHFABLES_BANK = {
      }
     }
    ],
-   "serial": 4,
-   "puzzleVersion": 1
+   "serial": 1,
+   "puzzleVersion": 2
   },
   {
-   "id": "catch-d-0005",
-   "date": "2026-12-18",
+   "id": "catch-d-0002",
+   "date": "2026-12-11",
    "difficulty": 3,
    "capstone": false,
    "title": "Is it right?",
    "parts": [
     {
-     "id": "catch-d-0005a",
+     "id": "catch-d-0002a",
      "label": "Is it right?",
      "concept": "check",
      "kind": "check",
@@ -558,7 +159,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0005b",
+     "id": "catch-d-0002b",
      "label": "Is it right?",
      "concept": "check",
      "kind": "check",
@@ -585,7 +186,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0005c",
+     "id": "catch-d-0002c",
      "label": "Is it right?",
      "concept": "check",
      "kind": "check",
@@ -614,18 +215,18 @@ window.CATCHFABLES_BANK = {
      }
     }
    ],
-   "serial": 5,
-   "puzzleVersion": 1
+   "serial": 2,
+   "puzzleVersion": 2
   },
   {
-   "id": "catch-d-0006",
-   "date": "2026-12-19",
+   "id": "catch-d-0003",
+   "date": "2026-12-12",
    "difficulty": 3.5,
    "capstone": false,
    "title": "Makes sense?",
    "parts": [
     {
-     "id": "catch-d-0006a",
+     "id": "catch-d-0003a",
      "label": "Makes sense?",
      "concept": "sense",
      "kind": "sense",
@@ -687,7 +288,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0006b",
+     "id": "catch-d-0003b",
      "label": "Makes sense?",
      "concept": "sense",
      "kind": "sense",
@@ -749,7 +350,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0006c",
+     "id": "catch-d-0003c",
      "label": "Makes sense?",
      "concept": "sense",
      "kind": "sense",
@@ -811,18 +412,18 @@ window.CATCHFABLES_BANK = {
      }
     }
    ],
-   "serial": 6,
-   "puzzleVersion": 1
+   "serial": 3,
+   "puzzleVersion": 2
   },
   {
-   "id": "catch-d-0007",
-   "date": "2026-12-20",
+   "id": "catch-d-0004",
+   "date": "2026-12-13",
    "difficulty": 4,
    "capstone": true,
    "title": "Sunday mix",
    "parts": [
     {
-     "id": "catch-d-0007a",
+     "id": "catch-d-0004a",
      "label": "Is it right?",
      "concept": "check",
      "kind": "check",
@@ -849,7 +450,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0007b",
+     "id": "catch-d-0004b",
      "label": "Makes sense?",
      "concept": "sense",
      "kind": "sense",
@@ -911,7 +512,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0007c",
+     "id": "catch-d-0004c",
      "label": "Real or made-up?",
      "concept": "real",
      "kind": "real",
@@ -943,7 +544,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0007d",
+     "id": "catch-d-0004d",
      "label": "Spot the made-up picture",
      "concept": "picture",
      "kind": "picture",
@@ -979,18 +580,18 @@ window.CATCHFABLES_BANK = {
      }
     }
    ],
-   "serial": 7,
-   "puzzleVersion": 1
+   "serial": 4,
+   "puzzleVersion": 2
   },
   {
-   "id": "catch-d-0008",
-   "date": "2026-12-21",
+   "id": "catch-d-0005",
+   "date": "2026-12-14",
    "difficulty": 1,
    "capstone": false,
    "title": "Is it right?",
    "parts": [
     {
-     "id": "catch-d-0008a",
+     "id": "catch-d-0005a",
      "label": "Is it right?",
      "concept": "check",
      "kind": "check",
@@ -1017,7 +618,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0008b",
+     "id": "catch-d-0005b",
      "label": "Is it right?",
      "concept": "check",
      "kind": "check",
@@ -1044,7 +645,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0008c",
+     "id": "catch-d-0005c",
      "label": "Is it right?",
      "concept": "check",
      "kind": "check",
@@ -1071,18 +672,18 @@ window.CATCHFABLES_BANK = {
      }
     }
    ],
-   "serial": 8,
-   "puzzleVersion": 1
+   "serial": 5,
+   "puzzleVersion": 2
   },
   {
-   "id": "catch-d-0009",
-   "date": "2026-12-22",
+   "id": "catch-d-0006",
+   "date": "2026-12-15",
    "difficulty": 1.5,
    "capstone": false,
    "title": "Makes sense?",
    "parts": [
     {
-     "id": "catch-d-0009a",
+     "id": "catch-d-0006a",
      "label": "Makes sense?",
      "concept": "sense",
      "kind": "sense",
@@ -1144,7 +745,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0009b",
+     "id": "catch-d-0006b",
      "label": "Makes sense?",
      "concept": "sense",
      "kind": "sense",
@@ -1206,7 +807,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0009c",
+     "id": "catch-d-0006c",
      "label": "Makes sense?",
      "concept": "sense",
      "kind": "sense",
@@ -1268,18 +869,18 @@ window.CATCHFABLES_BANK = {
      }
     }
    ],
-   "serial": 9,
-   "puzzleVersion": 1
+   "serial": 6,
+   "puzzleVersion": 2
   },
   {
-   "id": "catch-d-0010",
-   "date": "2026-12-23",
+   "id": "catch-d-0007",
+   "date": "2026-12-16",
    "difficulty": 2,
    "capstone": false,
    "title": "Real or made-up?",
    "parts": [
     {
-     "id": "catch-d-0010a",
+     "id": "catch-d-0007a",
      "label": "Real or made-up?",
      "concept": "real",
      "kind": "real",
@@ -1311,7 +912,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0010b",
+     "id": "catch-d-0007b",
      "label": "Real or made-up?",
      "concept": "real",
      "kind": "real",
@@ -1343,7 +944,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0010c",
+     "id": "catch-d-0007c",
      "label": "Real or made-up?",
      "concept": "real",
      "kind": "real",
@@ -1375,18 +976,18 @@ window.CATCHFABLES_BANK = {
      }
     }
    ],
-   "serial": 10,
-   "puzzleVersion": 1
+   "serial": 7,
+   "puzzleVersion": 2
   },
   {
-   "id": "catch-d-0011",
-   "date": "2026-12-24",
+   "id": "catch-d-0008",
+   "date": "2026-12-17",
    "difficulty": 2.5,
    "capstone": false,
    "title": "Spot the made-up picture",
    "parts": [
     {
-     "id": "catch-d-0011a",
+     "id": "catch-d-0008a",
      "label": "Spot the made-up picture",
      "concept": "picture",
      "kind": "picture",
@@ -1421,7 +1022,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0011b",
+     "id": "catch-d-0008b",
      "label": "Spot the made-up picture",
      "concept": "picture",
      "kind": "picture",
@@ -1457,7 +1058,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0011c",
+     "id": "catch-d-0008c",
      "label": "Spot the made-up picture",
      "concept": "picture",
      "kind": "picture",
@@ -1493,18 +1094,18 @@ window.CATCHFABLES_BANK = {
      }
     }
    ],
-   "serial": 11,
-   "puzzleVersion": 1
+   "serial": 8,
+   "puzzleVersion": 2
   },
   {
-   "id": "catch-d-0012",
-   "date": "2026-12-25",
+   "id": "catch-d-0009",
+   "date": "2026-12-18",
    "difficulty": 3,
    "capstone": false,
    "title": "Real or made-up?",
    "parts": [
     {
-     "id": "catch-d-0012a",
+     "id": "catch-d-0009a",
      "label": "Real or made-up?",
      "concept": "real",
      "kind": "real",
@@ -1536,7 +1137,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0012b",
+     "id": "catch-d-0009b",
      "label": "Real or made-up?",
      "concept": "real",
      "kind": "real",
@@ -1568,7 +1169,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0012c",
+     "id": "catch-d-0009c",
      "label": "Real or made-up?",
      "concept": "real",
      "kind": "real",
@@ -1600,18 +1201,18 @@ window.CATCHFABLES_BANK = {
      }
     }
    ],
-   "serial": 12,
-   "puzzleVersion": 1
+   "serial": 9,
+   "puzzleVersion": 2
   },
   {
-   "id": "catch-d-0013",
-   "date": "2026-12-26",
+   "id": "catch-d-0010",
+   "date": "2026-12-19",
    "difficulty": 3.5,
    "capstone": false,
    "title": "Spot the made-up picture",
    "parts": [
     {
-     "id": "catch-d-0013a",
+     "id": "catch-d-0010a",
      "label": "Spot the made-up picture",
      "concept": "picture",
      "kind": "picture",
@@ -1647,7 +1248,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0013b",
+     "id": "catch-d-0010b",
      "label": "Spot the made-up picture",
      "concept": "picture",
      "kind": "picture",
@@ -1683,7 +1284,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0013c",
+     "id": "catch-d-0010c",
      "label": "Spot the made-up picture",
      "concept": "picture",
      "kind": "picture",
@@ -1718,18 +1319,18 @@ window.CATCHFABLES_BANK = {
      }
     }
    ],
-   "serial": 13,
-   "puzzleVersion": 1
+   "serial": 10,
+   "puzzleVersion": 2
   },
   {
-   "id": "catch-d-0014",
-   "date": "2026-12-27",
+   "id": "catch-d-0011",
+   "date": "2026-12-20",
    "difficulty": 4,
    "capstone": true,
    "title": "Sunday mix",
    "parts": [
     {
-     "id": "catch-d-0014a",
+     "id": "catch-d-0011a",
      "label": "Is it right?",
      "concept": "check",
      "kind": "check",
@@ -1757,7 +1358,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0014b",
+     "id": "catch-d-0011b",
      "label": "Makes sense?",
      "concept": "sense",
      "kind": "sense",
@@ -1819,7 +1420,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0014c",
+     "id": "catch-d-0011c",
      "label": "Real or made-up?",
      "concept": "real",
      "kind": "real",
@@ -1851,7 +1452,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0014d",
+     "id": "catch-d-0011d",
      "label": "Spot the made-up picture",
      "concept": "picture",
      "kind": "picture",
@@ -1885,18 +1486,18 @@ window.CATCHFABLES_BANK = {
      }
     }
    ],
-   "serial": 14,
-   "puzzleVersion": 1
+   "serial": 11,
+   "puzzleVersion": 2
   },
   {
-   "id": "catch-d-0015",
-   "date": "2026-12-28",
+   "id": "catch-d-0012",
+   "date": "2026-12-21",
    "difficulty": 1,
    "capstone": false,
    "title": "Is it right?",
    "parts": [
     {
-     "id": "catch-d-0015a",
+     "id": "catch-d-0012a",
      "label": "Is it right?",
      "concept": "check",
      "kind": "check",
@@ -1923,7 +1524,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0015b",
+     "id": "catch-d-0012b",
      "label": "Is it right?",
      "concept": "check",
      "kind": "check",
@@ -1951,7 +1552,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0015c",
+     "id": "catch-d-0012c",
      "label": "Is it right?",
      "concept": "check",
      "kind": "check",
@@ -1978,18 +1579,18 @@ window.CATCHFABLES_BANK = {
      }
     }
    ],
-   "serial": 15,
-   "puzzleVersion": 1
+   "serial": 12,
+   "puzzleVersion": 2
   },
   {
-   "id": "catch-d-0016",
-   "date": "2026-12-29",
+   "id": "catch-d-0013",
+   "date": "2026-12-22",
    "difficulty": 1.5,
    "capstone": false,
    "title": "Makes sense?",
    "parts": [
     {
-     "id": "catch-d-0016a",
+     "id": "catch-d-0013a",
      "label": "Makes sense?",
      "concept": "sense",
      "kind": "sense",
@@ -2051,7 +1652,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0016b",
+     "id": "catch-d-0013b",
      "label": "Makes sense?",
      "concept": "sense",
      "kind": "sense",
@@ -2113,7 +1714,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0016c",
+     "id": "catch-d-0013c",
      "label": "Makes sense?",
      "concept": "sense",
      "kind": "sense",
@@ -2175,18 +1776,18 @@ window.CATCHFABLES_BANK = {
      }
     }
    ],
-   "serial": 16,
-   "puzzleVersion": 1
+   "serial": 13,
+   "puzzleVersion": 2
   },
   {
-   "id": "catch-d-0017",
-   "date": "2026-12-30",
+   "id": "catch-d-0014",
+   "date": "2026-12-23",
    "difficulty": 2,
    "capstone": false,
    "title": "Real or made-up?",
    "parts": [
     {
-     "id": "catch-d-0017a",
+     "id": "catch-d-0014a",
      "label": "Real or made-up?",
      "concept": "real",
      "kind": "real",
@@ -2218,7 +1819,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0017b",
+     "id": "catch-d-0014b",
      "label": "Real or made-up?",
      "concept": "real",
      "kind": "real",
@@ -2250,7 +1851,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0017c",
+     "id": "catch-d-0014c",
      "label": "Real or made-up?",
      "concept": "real",
      "kind": "real",
@@ -2282,18 +1883,18 @@ window.CATCHFABLES_BANK = {
      }
     }
    ],
-   "serial": 17,
-   "puzzleVersion": 1
+   "serial": 14,
+   "puzzleVersion": 2
   },
   {
-   "id": "catch-d-0018",
-   "date": "2026-12-31",
+   "id": "catch-d-0015",
+   "date": "2026-12-24",
    "difficulty": 2.5,
    "capstone": false,
    "title": "Spot the made-up picture",
    "parts": [
     {
-     "id": "catch-d-0018a",
+     "id": "catch-d-0015a",
      "label": "Spot the made-up picture",
      "concept": "picture",
      "kind": "picture",
@@ -2328,7 +1929,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0018b",
+     "id": "catch-d-0015b",
      "label": "Spot the made-up picture",
      "concept": "picture",
      "kind": "picture",
@@ -2364,7 +1965,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0018c",
+     "id": "catch-d-0015c",
      "label": "Spot the made-up picture",
      "concept": "picture",
      "kind": "picture",
@@ -2401,18 +2002,18 @@ window.CATCHFABLES_BANK = {
      }
     }
    ],
-   "serial": 18,
-   "puzzleVersion": 1
+   "serial": 15,
+   "puzzleVersion": 2
   },
   {
-   "id": "catch-d-0019",
-   "date": "2027-01-01",
+   "id": "catch-d-0016",
+   "date": "2026-12-25",
    "difficulty": 3,
    "capstone": false,
    "title": "Is it right?",
    "parts": [
     {
-     "id": "catch-d-0019a",
+     "id": "catch-d-0016a",
      "label": "Is it right?",
      "concept": "check",
      "kind": "check",
@@ -2438,7 +2039,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0019b",
+     "id": "catch-d-0016b",
      "label": "Is it right?",
      "concept": "check",
      "kind": "check",
@@ -2466,7 +2067,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0019c",
+     "id": "catch-d-0016c",
      "label": "Is it right?",
      "concept": "check",
      "kind": "check",
@@ -2494,18 +2095,18 @@ window.CATCHFABLES_BANK = {
      }
     }
    ],
-   "serial": 19,
-   "puzzleVersion": 1
+   "serial": 16,
+   "puzzleVersion": 2
   },
   {
-   "id": "catch-d-0020",
-   "date": "2027-01-02",
+   "id": "catch-d-0017",
+   "date": "2026-12-26",
    "difficulty": 3.5,
    "capstone": false,
    "title": "Real or made-up?",
    "parts": [
     {
-     "id": "catch-d-0020a",
+     "id": "catch-d-0017a",
      "label": "Real or made-up?",
      "concept": "real",
      "kind": "real",
@@ -2537,7 +2138,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0020b",
+     "id": "catch-d-0017b",
      "label": "Real or made-up?",
      "concept": "real",
      "kind": "real",
@@ -2569,7 +2170,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0020c",
+     "id": "catch-d-0017c",
      "label": "Real or made-up?",
      "concept": "real",
      "kind": "real",
@@ -2601,18 +2202,18 @@ window.CATCHFABLES_BANK = {
      }
     }
    ],
-   "serial": 20,
-   "puzzleVersion": 1
+   "serial": 17,
+   "puzzleVersion": 2
   },
   {
-   "id": "catch-d-0021",
-   "date": "2027-01-03",
+   "id": "catch-d-0018",
+   "date": "2026-12-27",
    "difficulty": 4,
    "capstone": true,
    "title": "Sunday mix",
    "parts": [
     {
-     "id": "catch-d-0021a",
+     "id": "catch-d-0018a",
      "label": "Is it right?",
      "concept": "check",
      "kind": "check",
@@ -2640,7 +2241,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0021b",
+     "id": "catch-d-0018b",
      "label": "Makes sense?",
      "concept": "sense",
      "kind": "sense",
@@ -2702,7 +2303,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0021c",
+     "id": "catch-d-0018c",
      "label": "Real or made-up?",
      "concept": "real",
      "kind": "real",
@@ -2734,7 +2335,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0021d",
+     "id": "catch-d-0018d",
      "label": "Spot the made-up picture",
      "concept": "picture",
      "kind": "picture",
@@ -2770,18 +2371,18 @@ window.CATCHFABLES_BANK = {
      }
     }
    ],
-   "serial": 21,
-   "puzzleVersion": 1
+   "serial": 18,
+   "puzzleVersion": 2
   },
   {
-   "id": "catch-d-0022",
-   "date": "2027-01-04",
+   "id": "catch-d-0019",
+   "date": "2026-12-28",
    "difficulty": 1,
    "capstone": false,
    "title": "Is it right?",
    "parts": [
     {
-     "id": "catch-d-0022a",
+     "id": "catch-d-0019a",
      "label": "Is it right?",
      "concept": "check",
      "kind": "check",
@@ -2807,7 +2408,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0022b",
+     "id": "catch-d-0019b",
      "label": "Is it right?",
      "concept": "check",
      "kind": "check",
@@ -2833,7 +2434,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0022c",
+     "id": "catch-d-0019c",
      "label": "Is it right?",
      "concept": "check",
      "kind": "check",
@@ -2862,18 +2463,18 @@ window.CATCHFABLES_BANK = {
      }
     }
    ],
-   "serial": 22,
-   "puzzleVersion": 1
+   "serial": 19,
+   "puzzleVersion": 2
   },
   {
-   "id": "catch-d-0023",
-   "date": "2027-01-05",
+   "id": "catch-d-0020",
+   "date": "2026-12-29",
    "difficulty": 1.5,
    "capstone": false,
    "title": "Makes sense?",
    "parts": [
     {
-     "id": "catch-d-0023a",
+     "id": "catch-d-0020a",
      "label": "Makes sense?",
      "concept": "sense",
      "kind": "sense",
@@ -2935,7 +2536,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0023b",
+     "id": "catch-d-0020b",
      "label": "Makes sense?",
      "concept": "sense",
      "kind": "sense",
@@ -2997,7 +2598,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0023c",
+     "id": "catch-d-0020c",
      "label": "Makes sense?",
      "concept": "sense",
      "kind": "sense",
@@ -3059,18 +2660,18 @@ window.CATCHFABLES_BANK = {
      }
     }
    ],
-   "serial": 23,
-   "puzzleVersion": 1
+   "serial": 20,
+   "puzzleVersion": 2
   },
   {
-   "id": "catch-d-0024",
-   "date": "2027-01-06",
+   "id": "catch-d-0021",
+   "date": "2026-12-30",
    "difficulty": 2,
    "capstone": false,
    "title": "Real or made-up?",
    "parts": [
     {
-     "id": "catch-d-0024a",
+     "id": "catch-d-0021a",
      "label": "Real or made-up?",
      "concept": "real",
      "kind": "real",
@@ -3102,7 +2703,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0024b",
+     "id": "catch-d-0021b",
      "label": "Real or made-up?",
      "concept": "real",
      "kind": "real",
@@ -3134,7 +2735,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0024c",
+     "id": "catch-d-0021c",
      "label": "Real or made-up?",
      "concept": "real",
      "kind": "real",
@@ -3166,18 +2767,18 @@ window.CATCHFABLES_BANK = {
      }
     }
    ],
-   "serial": 24,
-   "puzzleVersion": 1
+   "serial": 21,
+   "puzzleVersion": 2
   },
   {
-   "id": "catch-d-0025",
-   "date": "2027-01-07",
+   "id": "catch-d-0022",
+   "date": "2026-12-31",
    "difficulty": 2.5,
    "capstone": false,
    "title": "Spot the made-up picture",
    "parts": [
     {
-     "id": "catch-d-0025a",
+     "id": "catch-d-0022a",
      "label": "Spot the made-up picture",
      "concept": "picture",
      "kind": "picture",
@@ -3214,7 +2815,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0025b",
+     "id": "catch-d-0022b",
      "label": "Spot the made-up picture",
      "concept": "picture",
      "kind": "picture",
@@ -3249,7 +2850,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0025c",
+     "id": "catch-d-0022c",
      "label": "Spot the made-up picture",
      "concept": "picture",
      "kind": "picture",
@@ -3285,18 +2886,18 @@ window.CATCHFABLES_BANK = {
      }
     }
    ],
-   "serial": 25,
-   "puzzleVersion": 1
+   "serial": 22,
+   "puzzleVersion": 2
   },
   {
-   "id": "catch-d-0026",
-   "date": "2027-01-08",
+   "id": "catch-d-0023",
+   "date": "2027-01-01",
    "difficulty": 3,
    "capstone": false,
    "title": "Makes sense?",
    "parts": [
     {
-     "id": "catch-d-0026a",
+     "id": "catch-d-0023a",
      "label": "Makes sense?",
      "concept": "sense",
      "kind": "sense",
@@ -3358,7 +2959,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0026b",
+     "id": "catch-d-0023b",
      "label": "Makes sense?",
      "concept": "sense",
      "kind": "sense",
@@ -3420,7 +3021,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0026c",
+     "id": "catch-d-0023c",
      "label": "Makes sense?",
      "concept": "sense",
      "kind": "sense",
@@ -3482,18 +3083,18 @@ window.CATCHFABLES_BANK = {
      }
     }
    ],
-   "serial": 26,
-   "puzzleVersion": 1
+   "serial": 23,
+   "puzzleVersion": 2
   },
   {
-   "id": "catch-d-0027",
-   "date": "2027-01-09",
+   "id": "catch-d-0024",
+   "date": "2027-01-02",
    "difficulty": 3.5,
    "capstone": false,
    "title": "Spot the made-up picture",
    "parts": [
     {
-     "id": "catch-d-0027a",
+     "id": "catch-d-0024a",
      "label": "Spot the made-up picture",
      "concept": "picture",
      "kind": "picture",
@@ -3531,7 +3132,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0027b",
+     "id": "catch-d-0024b",
      "label": "Spot the made-up picture",
      "concept": "picture",
      "kind": "picture",
@@ -3565,7 +3166,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0027c",
+     "id": "catch-d-0024c",
      "label": "Spot the made-up picture",
      "concept": "picture",
      "kind": "picture",
@@ -3600,18 +3201,18 @@ window.CATCHFABLES_BANK = {
      }
     }
    ],
-   "serial": 27,
-   "puzzleVersion": 1
+   "serial": 24,
+   "puzzleVersion": 2
   },
   {
-   "id": "catch-d-0028",
-   "date": "2027-01-10",
+   "id": "catch-d-0025",
+   "date": "2027-01-03",
    "difficulty": 4,
    "capstone": true,
    "title": "Sunday mix",
    "parts": [
     {
-     "id": "catch-d-0028a",
+     "id": "catch-d-0025a",
      "label": "Is it right?",
      "concept": "check",
      "kind": "check",
@@ -3639,7 +3240,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0028b",
+     "id": "catch-d-0025b",
      "label": "Makes sense?",
      "concept": "sense",
      "kind": "sense",
@@ -3701,7 +3302,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0028c",
+     "id": "catch-d-0025c",
      "label": "Real or made-up?",
      "concept": "real",
      "kind": "real",
@@ -3733,7 +3334,7 @@ window.CATCHFABLES_BANK = {
      }
     },
     {
-     "id": "catch-d-0028d",
+     "id": "catch-d-0025d",
      "label": "Spot the made-up picture",
      "concept": "picture",
      "kind": "picture",
@@ -3768,8 +3369,8 @@ window.CATCHFABLES_BANK = {
      }
     }
    ],
-   "serial": 28,
-   "puzzleVersion": 1
+   "serial": 25,
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [

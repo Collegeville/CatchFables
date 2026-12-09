@@ -24,7 +24,8 @@ test('the committed bank is exactly what the builder makes', () => {
 
 test('the bank passes the core checks: IDs, serials, Sunday capstones', () => {
   assert.deepEqual(Fables.validateBank(committed), { ok: true, errors: [] });
-  assert.ok(committed.daily.length >= 28, 'at least four weeks of daily rounds');
+  assert.ok(committed.daily.length >= 25, 'four weeks of daily rounds, less the three days before launch');
+  assert.equal(committed.daily[0].date, '2026-12-10', 'daily rounds start on launch day, a Thursday');
   for (const l of [1, 2]) assert.ok(committed.unlimited.filter((p) => p.level === l).length >= 40, `at least 40 Unlimited puzzles at level ${l}`);
 });
 
@@ -33,7 +34,8 @@ test('every answer is worked out again by the checker, and none disagrees', () =
 });
 
 test('a round is three puzzles of one kind, Monday to Saturday, and Sunday is one of each', () => {
-  committed.daily.forEach((day, i) => {
+  committed.daily.forEach((day) => {
+    const i = (Fables.weekday(day.date) + 6) % 7; // Monday 0 to Sunday 6
     const kinds = day.parts.map((p) => p.kind);
     if (i % 7 === 6) assert.deepEqual(kinds, KINDS, day.id);
     else {
