@@ -3371,6 +3371,405 @@ window.CATCHFABLES_BANK = {
    ],
    "serial": 25,
    "puzzleVersion": 2
+  },
+  {
+   "id": "catch-d-0026",
+   "date": "2027-01-04",
+   "difficulty": 1,
+   "capstone": false,
+   "title": "Is it right?",
+   "parts": [
+    {
+     "id": "catch-d-0026a",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 0,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "count",
+      "item": "apple",
+      "n": 6,
+      "claim": 5,
+      "say": "I count 5 apples!",
+      "ask": "Is {R} right?",
+      "why": "Count again: there are 6 apples, not 5. {R} missed one.",
+      "right": false
+     },
+     "big": {
+      "sub": "grid",
+      "item": "fish",
+      "rows": 4,
+      "cols": 5,
+      "claim": 20,
+      "say": "There are 4 rows of 5 fish. That's 20 fish in all!",
+      "ask": "Is {R} right?",
+      "why": "Yes! 4 rows of 5 is 4 × 5 = 20.",
+      "right": true
+     }
+    },
+    {
+     "id": "catch-d-0026b",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 1,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "add",
+      "a": 2,
+      "b": 1,
+      "claim": 2,
+      "say": "2 + 1 = 2!",
+      "ask": "Is {R} right?",
+      "why": "Count the dots: 2 and 1 more make 3, not 2.",
+      "right": false
+     },
+     "big": {
+      "sub": "packs",
+      "packs": 3,
+      "each": 4,
+      "claim": 7,
+      "say": "3 packs with 4 stickers in each make 7 stickers!",
+      "ask": "Is {R} right?",
+      "why": "3 packs of 4 is 3 × 4 = 12. {R} added instead of multiplying.",
+      "right": false
+     }
+    },
+    {
+     "id": "catch-d-0026c",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 2,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "compare",
+      "x": 4,
+      "y": 9,
+      "say": "4 is bigger than 9!",
+      "ask": "Is {R} right?",
+      "why": "Oops! 9 is bigger than 4. {R} mixed up bigger and smaller.",
+      "right": false
+     },
+     "big": {
+      "sub": "time",
+      "start": "2:30",
+      "length": 30,
+      "claim": "2:00",
+      "say": "A show starts at 2:30 and lasts 30 minutes. It ends at 2:00!",
+      "ask": "Is {R} right?",
+      "why": "2:30 plus 30 minutes is 3:00, not 2:00. {R} forgot that 60 minutes make a new hour.",
+      "right": false
+     }
+    }
+   ],
+   "serial": 26,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0027",
+   "date": "2027-01-05",
+   "difficulty": 1.5,
+   "capstone": false,
+   "title": "Makes sense?",
+   "parts": [
+    {
+     "id": "catch-d-0027a",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 3,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "cow",
+      "small": "dog",
+      "names": {
+       "cow": "a cow",
+       "dog": "a big dog"
+      },
+      "ratio": 23.33,
+      "panels": [
+       {
+        "big": "cow",
+        "small": "dog",
+        "as": "same"
+       },
+       {
+        "big": "cow",
+        "small": "dog",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "A big dog is as heavy as a cow!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A cow is much heavier than a big dog: as heavy as about 23 of them."
+     },
+     "big": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "blue-whale",
+      "small": "dog",
+      "names": {
+       "blue-whale": "a blue whale",
+       "dog": "a big dog"
+      },
+      "ratio": 4000,
+      "panels": [
+       {
+        "big": "blue-whale",
+        "small": "dog",
+        "as": "sense"
+       },
+       {
+        "big": "blue-whale",
+        "small": "dog",
+        "as": "same"
+       }
+      ],
+      "answer": 0,
+      "say": "A blue whale is as heavy as a big dog!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A blue whale is much heavier than a big dog: as heavy as about 4,000 of them. A blue whale: about 130 tons. A big dog: about 66 pounds."
+     }
+    },
+    {
+     "id": "catch-d-0027b",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 0,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "m",
+      "claim": "same",
+      "big": "pencil",
+      "small": "ant",
+      "names": {
+       "pencil": "a pencil",
+       "ant": "an ant"
+      },
+      "ratio": 38,
+      "panels": [
+       {
+        "big": "pencil",
+        "small": "ant",
+        "as": "sense"
+       },
+       {
+        "big": "pencil",
+        "small": "ant",
+        "as": "same"
+       }
+      ],
+      "answer": 0,
+      "say": "A pencil is as big as an ant!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A pencil is much bigger than an ant: about 38 times as big."
+     },
+     "big": {
+      "dim": "kg",
+      "claim": "reverse",
+      "big": "watermelon",
+      "small": "mouse",
+      "names": {
+       "watermelon": "a watermelon",
+       "mouse": "a mouse"
+      },
+      "ratio": 400,
+      "panels": [
+       {
+        "big": "watermelon",
+        "small": "mouse",
+        "as": "reverse"
+       },
+       {
+        "big": "watermelon",
+        "small": "mouse",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "A mouse is heavier than a watermelon!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A watermelon is much heavier than a mouse: as heavy as about 400 of them. A watermelon: about 18 pounds. A mouse: less than an ounce."
+     }
+    },
+    {
+     "id": "catch-d-0027c",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 1,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "car",
+      "small": "egg",
+      "names": {
+       "car": "a car",
+       "egg": "an egg"
+      },
+      "ratio": 25000,
+      "panels": [
+       {
+        "big": "car",
+        "small": "egg",
+        "as": "same"
+       },
+       {
+        "big": "car",
+        "small": "egg",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "A car is as heavy as an egg!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A car is much heavier than an egg: as heavy as about 25,000 of them."
+     },
+     "big": {
+      "dim": "kg",
+      "claim": "reverse",
+      "big": "eiffel-tower",
+      "small": "bear",
+      "names": {
+       "eiffel-tower": "the Eiffel Tower",
+       "bear": "a bear"
+      },
+      "ratio": 33666.67,
+      "panels": [
+       {
+        "big": "eiffel-tower",
+        "small": "bear",
+        "as": "sense"
+       },
+       {
+        "big": "eiffel-tower",
+        "small": "bear",
+        "as": "reverse"
+       }
+      ],
+      "answer": 0,
+      "say": "A bear is heavier than the Eiffel Tower!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! The Eiffel Tower is much heavier than a bear: as heavy as about 34,000 of them. The Eiffel Tower: about 11,000 tons. A bear: about 660 pounds."
+     }
+    }
+   ],
+   "serial": 27,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0028",
+   "date": "2027-01-06",
+   "difficulty": 2,
+   "capstone": false,
+   "title": "Real or made-up?",
+   "parts": [
+    {
+     "id": "catch-d-0028a",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 2,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "whale-fish",
+      "real": false,
+      "say": "A whale is a kind of fish.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! Whales live in the sea, but they breathe air. They are mammals, like you.",
+      "source": {
+       "name": "San Diego Zoo: Whale",
+       "url": "https://animals.sandiegozoo.org/animals/whale",
+       "says": "Toothed whales have one blowhole"
+      }
+     },
+     "big": {
+      "fact": "atacama-dry",
+      "real": true,
+      "say": "The Atacama Desert in Chile is one of the driest places on Earth.",
+      "ask": "Is that real, or made-up?",
+      "why": "It's real! Some parts of the Atacama get almost no rain.",
+      "source": {
+       "name": "Wikipedia: Atacama Desert",
+       "url": "https://en.wikipedia.org/wiki/Atacama_Desert",
+       "says": "driest nonpolar desert in the world"
+      }
+     }
+    },
+    {
+     "id": "catch-d-0028b",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 3,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "antarctica-cold",
+      "real": true,
+      "say": "Antarctica is the coldest place on Earth.",
+      "ask": "Is that real, or made-up?",
+      "why": "It's real! Antarctica, at the bottom of the world, is the coldest continent.",
+      "source": {
+       "name": "Wikipedia: Antarctica",
+       "url": "https://en.wikipedia.org/wiki/Antarctica",
+       "says": "Antarctica is the coldest, driest, and windiest continent"
+      }
+     },
+     "big": {
+      "fact": "brain-ten-percent",
+      "real": false,
+      "say": "People only use ten percent of their brains.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! Scientists say we use all of our brain, just different parts for different jobs.",
+      "source": {
+       "name": "Scientific American: Do people only use 10 percent of their brains?",
+       "url": "https://www.scientificamerican.com/article/do-people-only-use-10-percent-of-their-brains/",
+       "says": "is so wrong it is almost laughable"
+      }
+     }
+    },
+    {
+     "id": "catch-d-0028c",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 0,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "moon-no-air",
+      "real": true,
+      "say": "There is no air to breathe on the Moon.",
+      "ask": "Is that real, or made-up?",
+      "why": "It's real! The Moon has almost no air. Astronauts bring their own in their space suits.",
+      "source": {
+       "name": "Wikipedia: Atmosphere of the Moon",
+       "url": "https://en.wikipedia.org/wiki/Atmosphere_of_the_Moon",
+       "says": "the Moon is considered to be surrounded by vacuum"
+      }
+     },
+     "big": {
+      "fact": "venus-shortest-day",
+      "real": false,
+      "say": "Venus has the shortest day of all the planets.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! Venus has the longest day. Jupiter's day is the shortest, about 10 hours.",
+      "source": {
+       "name": "NASA Space Place: How long is a day?",
+       "url": "https://spaceplace.nasa.gov/days/en/",
+       "says": "Venus 5,832 hours"
+      }
+     }
+    }
+   ],
+   "serial": 28,
+   "puzzleVersion": 1
   }
  ],
  "unlimited": [
