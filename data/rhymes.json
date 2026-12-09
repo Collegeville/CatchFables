@@ -1,7 +1,7 @@
 {
   "about": "Rhymes for 'Is that right?'. Words in the same family rhyme; words from different families don't. Early reader families are spelled alike. Big kid families rhyme with different spellings, and the lookalikes are pairs that are spelled alike but don't rhyme, the mistake a robot makes when it looks at letters instead of sounds.",
-  "review": "draft",
-  "reviewed_by": null,
+  "review": "reviewed",
+  "reviewed_by": "Michael A. Heroux, 2026-12-08",
   "early": [
     ["cat", "hat", "bat", "mat", "rat"],
     ["dog", "log", "frog", "fog"],
