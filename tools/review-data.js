@@ -91,6 +91,25 @@ if (sizes) {
       `<tr><td>${esc(x.name)}</td><td>${lvl(x.level)}</td><td class="num">${fmt(x.kg, 'kg')}</td><td class="num">${fmt(x.m, 'm')}</td><td>${src(x.source)}</td></tr>`)));
 }
 
+// CatchFables: rhymes.json (no ids: every family and pair is shown whole)
+const rhymes = load('rhymes.json');
+if (rhymes) {
+  const f = 'rhymes.json';
+  if (!rhymes.review || !('reviewed_by' in rhymes)) fail(f, '-', 'needs review and reviewed_by');
+  for (const l of ['early', 'big']) {
+    const seen = new Set();
+    for (const fam of rhymes[l]) {
+      if (fam.length < 3) fail(f, fam[0], 'a family needs at least three words');
+      for (const w of fam) { if (seen.has(w)) fail(f, w, `appears twice in the ${LEVEL[l]} families`); seen.add(w); }
+    }
+  }
+  for (const [a, b] of rhymes.lookalikes) if (a.slice(-2) !== b.slice(-2)) fail(f, `${a}/${b}`, 'a lookalike pair should end in the same letters');
+  counts.push(`Rhymes (for "Is that right?"): ${rhymes.early.length} Early reader families, ${rhymes.big.length} Big kid families, ${rhymes.lookalikes.length} lookalike pairs that don't rhyme`);
+  sections.push(head('Rhymes (data/rhymes.json)', rhymes) + ['early', 'big'].map(l => `<h3>${LEVEL[l]}: these rhyme</h3>` +
+    table(['Family'], rhymes[l].map(fam => `<tr><td>${esc(fam.join(', '))}</td></tr>`))).join('') +
+    '<h3>Big kid: spelled alike, but these don\'t rhyme</h3>' + table(['Pair'], rhymes.lookalikes.map(([a, b]) => `<tr><td class="no">${esc(a)} / ${esc(b)}</td></tr>`)));
+}
+
 // FairFables: privacy.json and kindness.json (rule tables)
 for (const [file, title, key, field] of [['privacy.json', 'Keep it private', 'questions', 'ask'], ['kindness.json', 'Is that kind?', 'requests', 'ask']]) {
   const d = load(file);

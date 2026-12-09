@@ -1,0 +1,107 @@
+/* CatchFables: big, friendly, tap-only. The core's styles do the page; these do the robot, the
+   speech bubble, the board and the big answer buttons. © 2026 Michael A. Heroux. MIT License. */
+
+.fables {
+  --kid-ink: #22324f;
+  --kid-card: #ffffff;
+  --kid-line: #3a4a6b;
+  --kid-soft: #fff6e0;
+  --kid-yes: #2e9e6b;
+  --kid-font: ui-rounded, 'Arial Rounded MT Bold', 'Trebuchet MS', system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  .fables { --kid-ink: #f3f0e6; --kid-card: #26314d; --kid-line: #9fb0d6; --kid-soft: #1f2840; --kid-yes: #6fd3a0; }
+}
+
+.fables-puzzle, .catch-welcome { font-family: var(--kid-font); }
+.catch-svg { display: inline-flex; line-height: 0; }
+.catch-svg svg { width: 100%; height: auto; }
+
+/* The welcome and the level choice */
+.catch-robots { display: flex; justify-content: center; gap: 8px; margin: 6px 0 10px; }
+.catch-robots figure { margin: 0; width: 76px; text-align: center; font-weight: 700; }
+.catch-robots .catch-svg { width: 70px; }
+.catch-who { margin: 18px 0 8px; font: 700 1.3rem/1.2 var(--kid-font); text-align: center; }
+.catch-levels { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 480px) { .catch-levels { grid-template-columns: 1fr; } }
+.catch-big {
+  display: flex; align-items: center; gap: 12px; min-height: 76px; padding: 10px 16px;
+  border: 4px solid var(--kid-line); border-radius: 20px; background: #ffc94a; color: #22324f;
+  font: 700 1.3rem/1.2 var(--kid-font); text-align: left; cursor: pointer;
+}
+.catch-big .catch-svg { width: 44px; flex: none; }
+.catch-big small { display: block; font-size: 0.8rem; font-weight: 500; }
+.catch-grownups { margin-top: 22px; text-align: center; font-size: 0.85rem; }
+
+/* The level bar */
+.catch-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin: 0 0 8px; font-size: 0.9rem; }
+.catch-level-name { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; }
+.catch-level-name .catch-svg { width: 22px; }
+.catch-link { padding: 8px 2px; border: 0; background: none; color: var(--accent); font: inherit; text-decoration: underline; cursor: pointer; min-height: 44px; }
+
+/* The robot and its speech bubble */
+.catch-stage { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 10px; align-items: end; }
+@media (max-width: 480px) { .catch-stage { grid-template-columns: 84px minmax(0, 1fr); } }
+.catch-robot .catch-svg { width: 100%; }
+.catch-bubble {
+  position: relative; margin-bottom: 28px; padding: 12px 14px; border: 3px solid var(--kid-line); border-radius: 22px;
+  background: var(--kid-card); color: var(--kid-ink); font: 600 clamp(1.15rem, 3.6vw, 1.4rem)/1.35 var(--kid-font);
+}
+.catch-bubble::after {
+  content: ''; position: absolute; left: -13px; bottom: 18px; width: 20px; height: 20px; background: var(--kid-card);
+  border-left: 3px solid var(--kid-line); border-bottom: 3px solid var(--kid-line); transform: rotate(45deg);
+}
+.catch-welcome .catch-bubble { margin-bottom: 0; }
+.catch-welcome .catch-bubble::after { display: none; }
+.catch-bubble p { margin: 0; }
+.catch-kind { margin: 0 0 4px !important; font: 600 0.9rem/1.2 var(--kid-font) !important; color: var(--muted); }
+.catch-say { margin: 0; overflow-wrap: anywhere; }
+.catch-speaker {
+  float: right; display: grid; place-items: center; width: 48px; height: 48px; margin: -4px -4px 6px 8px;
+  border: 3px solid var(--kid-line); border-radius: 50%; background: #ffc94a; color: #22324f; cursor: pointer;
+}
+.catch-speaker .catch-svg { width: 24px; }
+
+/* The board */
+.catch-board { padding: 12px; border: 3px solid var(--kid-line); border-radius: 22px; background: var(--kid-soft); }
+.catch-ask { margin: 0 0 10px; font: 700 1.25rem/1.25 var(--kid-font); text-align: center; }
+.catch-show { display: flex; justify-content: center; margin: 2px 0 12px; }
+.catch-count, .catch-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; max-width: 420px; }
+.catch-grid { display: inline-grid; gap: 4px; }
+.catch-count svg, .catch-grid svg { width: 42px; height: 42px; }
+.catch-grid svg { width: 34px; height: 34px; }
+.catch-sum { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; font: 700 2rem/1 var(--kid-font); }
+.catch-dots { display: inline-flex; flex-wrap: wrap; gap: 6px; max-width: 160px; }
+.catch-dots i { display: inline-block; width: 24px; height: 24px; border: 2px solid #3a4a6b; border-radius: 50%; }
+.catch-numbers, .catch-words { display: flex; gap: 28px; justify-content: center; font: 700 2.4rem/1 var(--kid-font); }
+.catch-words span { padding: 6px 14px; border-radius: 14px; background: var(--kid-card); border: 3px solid var(--kid-line); }
+
+/* The answers: big, with a picture beside every word */
+.catch-answers { display: grid; gap: 12px; }
+.catch-answers.two { grid-template-columns: 1fr 1fr; }
+.catch-answers.pictures { grid-template-columns: 1fr 1fr; }
+@media (max-width: 420px) { .catch-answers.pictures { grid-template-columns: 1fr; } }
+.catch-answer {
+  display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 76px; padding: 10px;
+  border: 4px solid var(--kid-line); border-radius: 20px; background: var(--kid-card); color: var(--kid-ink);
+  font: 700 clamp(1.15rem, 4vw, 1.45rem)/1.15 var(--kid-font); cursor: pointer;
+}
+.catch-answer .catch-svg { width: 40px; flex: none; }
+.catch-answer.catch-picture { padding: 6px; }
+.catch-answer.catch-picture .catch-svg { width: 100%; }
+.catch-answer.catch-picture svg { border-radius: 12px; }
+.catch-answer:not(:disabled):hover { background: var(--kid-soft); } /* no movement: a lift flickers under a pointer at its edge */
+.catch-answer.tried { opacity: 0.45; }
+.catch-answer.is-answer { opacity: 1; border-color: var(--kid-yes); box-shadow: 0 0 0 4px var(--kid-yes); }
+.catch-answer:disabled { cursor: default; }
+.catch-panel-name { font: 700 12px var(--kid-font); fill: #22324f; }
+.catch-hint { margin: 12px 0 0; font: 600 1.1rem/1.3 var(--kid-font); text-align: center; }
+.catch-why { margin: 10px 0 0; font: 600 1.15rem/1.4 var(--kid-font); }
+
+/* After the round: "One more at your level" is the big Play more button */
+.fables-one-more { min-height: 64px; font-size: 1.15rem !important; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .catch-stage.mood-proud .catch-robot, .catch-stage.mood-happy .catch-robot { animation: catch-hop 420ms ease-out; }
+  @keyframes catch-hop { 40% { transform: translateY(-10px) rotate(-3deg); } }
+}

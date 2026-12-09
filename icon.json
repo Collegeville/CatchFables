@@ -1,0 +1,105 @@
+{
+  "color": "#c2410c",
+  "accent": "#5ec2c6",
+  "out": "icons",
+  "alt": "CatchFables icon: a friendly robot face looking through a magnifying glass",
+  "symbol": [
+    {
+      "rect": [
+        0.47,
+        0.15,
+        0.06,
+        0.08
+      ],
+      "fill": "paper"
+    },
+    {
+      "circle": [
+        0.5,
+        0.155,
+        0.045
+      ],
+      "fill": "accent"
+    },
+    {
+      "rect": [
+        0.16,
+        0.22,
+        0.56,
+        0.44
+      ],
+      "fill": "paper"
+    },
+    {
+      "rect": [
+        0.12,
+        0.36,
+        0.05,
+        0.16
+      ],
+      "fill": "paper"
+    },
+    {
+      "circle": [
+        0.32,
+        0.4,
+        0.055
+      ],
+      "fill": "accent"
+    },
+    {
+      "rect": [
+        0.28,
+        0.54,
+        0.24,
+        0.05
+      ],
+      "fill": "accent"
+    },
+    {
+      "circle": [
+        0.6,
+        0.5,
+        0.17
+      ],
+      "fill": "accent"
+    },
+    {
+      "circle": [
+        0.6,
+        0.5,
+        0.115
+      ],
+      "fill": "soft"
+    },
+    {
+      "circle": [
+        0.6,
+        0.47,
+        0.065
+      ],
+      "fill": "accent"
+    },
+    {
+      "poly": [
+        [
+          0.7,
+          0.62
+        ],
+        [
+          0.76,
+          0.56
+        ],
+        [
+          0.9,
+          0.8
+        ],
+        [
+          0.84,
+          0.86
+        ]
+      ],
+      "fill": "accent"
+    }
+  ]
+}
