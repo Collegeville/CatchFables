@@ -1,9 +1,10 @@
+/*! FablesCore kids: drawing the robots. */
 // Drawing the robots, in four moods: happy, think, oops and proud. Shared by the Young Learners
-// games (CatchFables, TeachFables, FairFables); the robots' names and colors come from robots.js.
+// games (CatchFables, TeachFables, FairFables); the robots' names and colors come from kids/robots.js.
 // Original drawings, made with Claude. Code: MIT. Drawings: CC BY 4.0, © 2026 Michael A. Heroux.
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory();
-  else root.KidsRobot = factory();
+  else root.FablesKids = Object.assign(root.FablesKids || {}, factory());
 })(typeof self !== 'undefined' ? self : this, function () {
   'use strict';
   const LINE = '#3a4a6b';

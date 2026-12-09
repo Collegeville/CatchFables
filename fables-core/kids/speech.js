@@ -1,10 +1,11 @@
+/*! FablesCore kids: read-aloud. */
 // Read-aloud for the Young Learners games, with the browser's own voice (speechSynthesis). Nothing
 // is recorded and nothing is sent anywhere; the games never use a microphone.
 // Browsers allow sound only after the player has tapped something, so speaking by itself waits for
 // the first tap of the visit. Code: MIT, © 2026 Michael A. Heroux.
 (function (root, factory) {
-  if (typeof module === 'object' && module.exports) module.exports = factory(null);
-  else root.KidsSpeech = factory(root);
+  if (typeof module === 'object' && module.exports) module.exports = { speech: factory(null) };
+  else root.FablesKids = Object.assign(root.FablesKids || {}, { speech: factory(root) });
 })(typeof self !== 'undefined' ? self : this, function (win) {
   'use strict';
   const can = (() => { try { return !!win && 'speechSynthesis' in win && typeof win.SpeechSynthesisUtterance === 'function'; } catch { return false; } })();

@@ -109,7 +109,7 @@ test('the published site holds only daily puzzles through today', () => {
     new Function('window', readFileSync(join(out, 'puzzles', 'bank.js'), 'utf8'))(sandbox);
     assert.equal(sandbox.CATCHFABLES_BANK.daily.at(-1).date, tenth);
     assert.equal(sandbox.CATCHFABLES_BANK.unlimited.length, committed.unlimited.length);
-    for (const f of ['index.html', 'grown-ups.html', 'robots.js', 'kids/robot.js', 'kids/speech.js', 'art/scenes.js', 'icons/icon.svg'])
+    for (const f of ['index.html', 'grown-ups.html', 'fables-core/kids/kit.js', 'art/scenes.js', 'icons/icon.svg'])
       assert.ok(existsSync(join(out, f)), `${f} is published`);
   } finally {
     rmSync(out, { recursive: true, force: true });
