@@ -12,7 +12,8 @@
   const BANK = window.CATCHFABLES_BANK;
   const GAME_ID = 'catchfables';
 
-  const store = window.Fables.createStore(GAME_ID);
+  // This tab's player's store (kids/players.js): each child keeps their own stars and progress.
+  const store = FablesKids.players.store(GAME_ID);
   const kit = FablesKids.kit({
     store,
     intro: (robots) => {
