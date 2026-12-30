@@ -29,6 +29,10 @@ const WEEKS = 4;
 // Rounds laid out before launch day are held, not dropped: they keep their weekday and are played in
 // the week after the launch bank (LAUNCH_WEEKS weeks). Weeks added later go after that week.
 const LAUNCH_WEEKS = 4;
+// Edition 2: 32 more days, from Thursday 2027-01-07 (the day after the held rounds) through Sunday
+// 2027-02-07. It is made after edition 1, with a seed of its own, so edition 1 never changes. Facts
+// marked "edition": 2 come up only here.
+const EDITION_2 = { seed: 20270108, first: '2027-01-07', weeks: [4, 5, 6, 7, 8] };
 const UNLIMITED_PER_LEVEL = 50;
 const LEVELS = ['early', 'big'];
 const LEVEL_NUMBER = { early: 1, big: 2 };
@@ -60,7 +64,7 @@ function rng(seed) {
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
   };
 }
-const R = rng(SEED);
+let R = rng(SEED);
 const int = (lo, hi) => lo + Math.floor(R() * (hi - lo + 1));
 const pick = (list) => list[Math.floor(R() * list.length)];
 function shuffle(list) {
@@ -217,8 +221,8 @@ function makeSense(level) {
 }
 
 // ------------------------------------------------------------------ real: real or made-up?
-const factQueue = Object.fromEntries(LEVELS.map((l) => {
-  const mine = FACTS.facts.filter((f) => f.level === l);
+const factsFor = (edition) => Object.fromEntries(LEVELS.map((l) => {
+  const mine = FACTS.facts.filter((f) => f.level === l && (f.edition ?? 1) === edition);
   const real = shuffle(mine.filter((f) => f.real));
   const made = shuffle(mine.filter((f) => !f.real));
   const out = [];
@@ -228,6 +232,7 @@ const factQueue = Object.fromEntries(LEVELS.map((l) => {
   }
   return [l, out];
 }));
+let factQueue = factsFor(1);
 function makeReal(level) {
   const f = factQueue[level].shift();
   if (!f) throw new Error(`Ran out of ${level} facts`);
@@ -393,6 +398,20 @@ function build() {
   const held = daily.splice(0, daily.findIndex((p) => Fables.dayNumber(p.date) >= Fables.dayNumber(LAUNCH_DAY)));
   daily.push(...held.map((p) => ({ ...p, date: Fables.addDays(p.date, 7 * LAUNCH_WEEKS) })));
   daily.sort((a, b) => Fables.dayNumber(a.date) - Fables.dayNumber(b.date));
+  // Edition 2, after everything in edition 1 is made.
+  R = rng(EDITION_2.seed);
+  factQueue = factsFor(2);
+  for (const w of EDITION_2.weeks) {
+    const week = [...KINDS, ...WEEKEND[w % WEEKEND.length]];
+    for (let d = 0; d < 7; d++) {
+      const date = Fables.addDays(FIRST_MONDAY, 7 * w + d);
+      if (Fables.dayNumber(date) < Fables.dayNumber(EDITION_2.first)) continue;
+      const sunday = d === 6;
+      const kinds = sunday ? KINDS : [week[d], week[d], week[d]];
+      const parts = kinds.map((k) => part(k, robotTurn++ % ROBOTS.length));
+      daily.push({ date, difficulty: 1 + d * 0.5, capstone: sunday, title: sunday ? 'Sunday mix' : LABEL[week[d]], parts });
+    }
+  }
   const numbered = Fables.assignSerials(daily).map((p) => {
     const id = `catch-d-${String(p.serial).padStart(4, '0')}`;
     return { id, ...p, parts: p.parts.map((q, k) => ({ id: `${id}${'abcd'[k]}`, ...q })) };
