@@ -3770,6 +3770,4353 @@ window.CATCHFABLES_BANK = {
    ],
    "serial": 28,
    "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0029",
+   "date": "2027-01-07",
+   "difficulty": 2.5,
+   "capstone": false,
+   "title": "Spot the made-up picture",
+   "parts": [
+    {
+     "id": "catch-d-0029a",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 0,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "house-door",
+      "params": {
+       "wall": "#cfe8ff",
+       "roof": "#e5383b",
+       "door": "#a78bfa",
+       "doorLeft": false
+      },
+      "answer": 1,
+      "tell": "a floating door",
+      "say": "Here are two pictures of a house. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Look at the door.",
+      "why": "One door floats up the wall, where nobody could walk through it. A real door reaches the ground."
+     },
+     "big": {
+      "scene": "sign",
+      "params": {
+       "word": "ZOO",
+       "jumbled": "OZO",
+       "board": "#2e9e6b"
+      },
+      "answer": 1,
+      "tell": "jumbled letters",
+      "say": "Here are two pictures of a sign. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Read the sign.",
+      "why": "One sign’s letters are jumbled. Computer-made pictures often get words wrong."
+     }
+    },
+    {
+     "id": "catch-d-0029b",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 1,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "bird-legs",
+      "params": {
+       "feather": "#4f8cff",
+       "bg": "#fff6e0"
+      },
+      "answer": 0,
+      "tell": "three legs",
+      "say": "Here are two pictures of a bird. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Count the legs.",
+      "why": "Birds have two legs. One bird has three! Computers can add an extra leg."
+     },
+     "big": {
+      "scene": "cat-tail",
+      "params": {
+       "fur": "#b8bfcc",
+       "bg": "#e8f4fb"
+      },
+      "answer": 0,
+      "tell": "two tails",
+      "say": "Here are two pictures of a cat. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Count the tails.",
+      "why": "One cat has two tails! Computer-made pictures sometimes add an extra part."
+     }
+    },
+    {
+     "id": "catch-d-0029c",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 2,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "clock",
+      "params": {
+       "hour": 4,
+       "minute": 45,
+       "rim": "#5ec2c6",
+       "wall": "#f1f7e8"
+      },
+      "answer": 1,
+      "tell": "no hands",
+      "say": "Here are two pictures of a clock. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Look at the clock’s face.",
+      "why": "One clock has no hands, so it can’t tell the time. Computers can draw things that look right but don’t work."
+     },
+     "big": {
+      "scene": "clock",
+      "params": {
+       "hour": 7,
+       "minute": 30,
+       "rim": "#5ec2c6",
+       "wall": "#fff6e0"
+      },
+      "answer": 1,
+      "tell": "no hands",
+      "say": "Here are two pictures of a clock. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Look at the clock’s face.",
+      "why": "One clock has no hands, so it can’t tell the time. Computers can draw things that look right but don’t work."
+     }
+    }
+   ],
+   "serial": 29,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0030",
+   "date": "2027-01-08",
+   "difficulty": 3,
+   "capstone": false,
+   "title": "Is it right?",
+   "parts": [
+    {
+     "id": "catch-d-0030a",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 3,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "count",
+      "item": "ball",
+      "n": 4,
+      "claim": 3,
+      "say": "I count 3 balls!",
+      "ask": "Is {R} right?",
+      "why": "Count again: there are 4 balls, not 3. {R} missed one.",
+      "right": false
+     },
+     "big": {
+      "sub": "packs",
+      "packs": 3,
+      "each": 7,
+      "claim": 10,
+      "say": "3 packs with 7 marbles in each make 10 marbles!",
+      "ask": "Is {R} right?",
+      "why": "3 packs of 7 is 3 × 7 = 21. {R} added instead of multiplying.",
+      "right": false
+     }
+    },
+    {
+     "id": "catch-d-0030b",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 0,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "add",
+      "a": 1,
+      "b": 5,
+      "claim": 6,
+      "say": "1 + 5 = 6!",
+      "ask": "Is {R} right?",
+      "why": "Yes! 1 and 5 more make 6. Count the dots to check.",
+      "right": true
+     },
+     "big": {
+      "sub": "time",
+      "start": "4:30",
+      "length": 30,
+      "claim": "5:00",
+      "say": "A show starts at 4:30 and lasts 30 minutes. It ends at 5:00!",
+      "ask": "Is {R} right?",
+      "why": "Yes! 4:30 plus 30 minutes is 5:00.",
+      "right": true
+     }
+    },
+    {
+     "id": "catch-d-0030c",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 1,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "compare",
+      "x": 17,
+      "y": 9,
+      "say": "17 is bigger than 9!",
+      "ask": "Is {R} right?",
+      "why": "Yes! 17 is bigger than 9.",
+      "right": true
+     },
+     "big": {
+      "sub": "compare",
+      "x": 53,
+      "y": 35,
+      "say": "53 is bigger than 35!",
+      "ask": "Is {R} right?",
+      "why": "Yes! 53 is bigger than 35: look at the tens first.",
+      "right": true
+     }
+    }
+   ],
+   "serial": 30,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0031",
+   "date": "2027-01-09",
+   "difficulty": 3.5,
+   "capstone": false,
+   "title": "Makes sense?",
+   "parts": [
+    {
+     "id": "catch-d-0031a",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 2,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "car",
+      "small": "basketball",
+      "names": {
+       "car": "a car",
+       "basketball": "a basketball"
+      },
+      "ratio": 2333.33,
+      "panels": [
+       {
+        "big": "car",
+        "small": "basketball",
+        "as": "sense"
+       },
+       {
+        "big": "car",
+        "small": "basketball",
+        "as": "same"
+       }
+      ],
+      "answer": 0,
+      "say": "A car is as heavy as a basketball!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A car is much heavier than a basketball: as heavy as about 2,300 of them."
+     },
+     "big": {
+      "dim": "m",
+      "claim": "reverse",
+      "big": "redwood",
+      "small": "watermelon",
+      "names": {
+       "redwood": "a giant redwood tree",
+       "watermelon": "a watermelon"
+      },
+      "ratio": 250,
+      "panels": [
+       {
+        "big": "redwood",
+        "small": "watermelon",
+        "as": "reverse"
+       },
+       {
+        "big": "redwood",
+        "small": "watermelon",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "A watermelon is bigger than a giant redwood tree!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A giant redwood tree is much bigger than a watermelon: about 250 times as big. A giant redwood tree: about 330 feet. A watermelon: about 16 inches."
+     }
+    },
+    {
+     "id": "catch-d-0031b",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 3,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "m",
+      "claim": "same",
+      "big": "horse",
+      "small": "egg",
+      "names": {
+       "horse": "a horse",
+       "egg": "an egg"
+      },
+      "ratio": 40,
+      "panels": [
+       {
+        "big": "horse",
+        "small": "egg",
+        "as": "same"
+       },
+       {
+        "big": "horse",
+        "small": "egg",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "An egg is as big as a horse!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A horse is much bigger than an egg: about 40 times as big."
+     },
+     "big": {
+      "dim": "kg",
+      "claim": "reverse",
+      "big": "airplane",
+      "small": "bear",
+      "names": {
+       "airplane": "a passenger jet",
+       "bear": "a bear"
+      },
+      "ratio": 136.67,
+      "panels": [
+       {
+        "big": "airplane",
+        "small": "bear",
+        "as": "reverse"
+       },
+       {
+        "big": "airplane",
+        "small": "bear",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "A bear is heavier than a passenger jet!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A passenger jet is much heavier than a bear: as heavy as about 140 of them. A passenger jet: about 45 tons. A bear: about 660 pounds."
+     }
+    },
+    {
+     "id": "catch-d-0031c",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 0,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "bear",
+      "small": "watermelon",
+      "names": {
+       "bear": "a bear",
+       "watermelon": "a watermelon"
+      },
+      "ratio": 37.5,
+      "panels": [
+       {
+        "big": "bear",
+        "small": "watermelon",
+        "as": "same"
+       },
+       {
+        "big": "bear",
+        "small": "watermelon",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "A watermelon is as heavy as a bear!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A bear is much heavier than a watermelon: as heavy as about 38 of them."
+     },
+     "big": {
+      "dim": "kg",
+      "claim": "reverse",
+      "big": "eiffel-tower",
+      "small": "rabbit",
+      "names": {
+       "eiffel-tower": "the Eiffel Tower",
+       "rabbit": "a rabbit"
+      },
+      "ratio": 5050000,
+      "panels": [
+       {
+        "big": "eiffel-tower",
+        "small": "rabbit",
+        "as": "reverse"
+       },
+       {
+        "big": "eiffel-tower",
+        "small": "rabbit",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "A rabbit is heavier than the Eiffel Tower!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! The Eiffel Tower is much heavier than a rabbit: as heavy as about 5,100,000 of them. The Eiffel Tower: about 11,000 tons. A rabbit: about 4 pounds."
+     }
+    }
+   ],
+   "serial": 31,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0032",
+   "date": "2027-01-10",
+   "difficulty": 4,
+   "capstone": true,
+   "title": "Sunday mix",
+   "parts": [
+    {
+     "id": "catch-d-0032a",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 1,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "rhyme",
+      "w1": "rake",
+      "w2": "see",
+      "say": "Rake rhymes with see!",
+      "ask": "Is {R} right?",
+      "why": "Say them out loud: rake, see. They don't end with the same sound, so they don't rhyme.",
+      "right": false
+     },
+     "big": {
+      "sub": "rhyme",
+      "w1": "hour",
+      "w2": "four",
+      "say": "Hour rhymes with four, because they're spelled alike!",
+      "ask": "Is {R} right?",
+      "why": "Say them out loud: hour, four. They look alike, but they don't sound alike. Rhymes are about sounds, not letters.",
+      "right": false
+     }
+    },
+    {
+     "id": "catch-d-0032b",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 2,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "m",
+      "claim": "same",
+      "big": "elephant",
+      "small": "hummingbird",
+      "names": {
+       "elephant": "an elephant",
+       "hummingbird": "a hummingbird"
+      },
+      "ratio": 66.67,
+      "panels": [
+       {
+        "big": "elephant",
+        "small": "hummingbird",
+        "as": "same"
+       },
+       {
+        "big": "elephant",
+        "small": "hummingbird",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "A hummingbird is as big as an elephant!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! An elephant is much bigger than a hummingbird: about 67 times as big."
+     },
+     "big": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "airplane",
+      "small": "giraffe",
+      "names": {
+       "airplane": "a passenger jet",
+       "giraffe": "a giraffe"
+      },
+      "ratio": 41,
+      "panels": [
+       {
+        "big": "airplane",
+        "small": "giraffe",
+        "as": "sense"
+       },
+       {
+        "big": "airplane",
+        "small": "giraffe",
+        "as": "same"
+       }
+      ],
+      "answer": 0,
+      "say": "A passenger jet is as heavy as a giraffe!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A passenger jet is much heavier than a giraffe: as heavy as about 41 of them. A passenger jet: about 45 tons. A giraffe: about 2,200 pounds."
+     }
+    },
+    {
+     "id": "catch-d-0032c",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 3,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "insect-eight-legs",
+      "real": false,
+      "say": "Insects have eight legs.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! Insects have six legs. Spiders have eight.",
+      "source": {
+       "name": "San Diego Zoo: Spider",
+       "url": "https://animals.sandiegozoo.org/animals/spider",
+       "says": "Spiders have eight legs while insects have six"
+      }
+     },
+     "big": {
+      "fact": "sunlight-left-earlier",
+      "real": true,
+      "say": "The sunlight you see now left the Sun about eight minutes ago.",
+      "ask": "Is that real, or made-up?",
+      "why": "It's real! Light is fast, but the Sun is so far away that the trip takes about 8 minutes.",
+      "source": {
+       "name": "Wikipedia: Sunlight",
+       "url": "https://en.wikipedia.org/wiki/Sunlight",
+       "says": "Sunlight takes about 8.3 minutes to reach Earth"
+      }
+     }
+    },
+    {
+     "id": "catch-d-0032d",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 0,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "hand",
+      "params": {
+       "skin": "#f6c9a0",
+       "sleeve": "#e5383b",
+       "bg": "#fff6e0"
+      },
+      "answer": 0,
+      "tell": "six fingers",
+      "say": "Here are two pictures of a waving hand. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Count the fingers.",
+      "why": "Count the fingers: one hand has six! Computer-made pictures often get hands wrong."
+     },
+     "big": {
+      "scene": "house-door",
+      "params": {
+       "wall": "#ffd6e0",
+       "roof": "#4f8cff",
+       "door": "#7a5233",
+       "doorLeft": true
+      },
+      "answer": 1,
+      "tell": "a floating door",
+      "say": "Here are two pictures of a house. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Look at the door.",
+      "why": "One door floats up the wall, where nobody could walk through it. A real door reaches the ground."
+     }
+    }
+   ],
+   "serial": 32,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0033",
+   "date": "2027-01-11",
+   "difficulty": 1,
+   "capstone": false,
+   "title": "Is it right?",
+   "parts": [
+    {
+     "id": "catch-d-0033a",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 1,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "count",
+      "item": "apple",
+      "n": 5,
+      "claim": 5,
+      "say": "I count 5 apples!",
+      "ask": "Is {R} right?",
+      "why": "Yes! There are 5 apples. {R} counted carefully.",
+      "right": true
+     },
+     "big": {
+      "sub": "grid",
+      "item": "cupcake",
+      "rows": 5,
+      "cols": 4,
+      "claim": 9,
+      "say": "There are 5 rows of 4 cupcakes. That's 9 cupcakes in all!",
+      "ask": "Is {R} right?",
+      "why": "5 rows of 4 is 5 × 4 = 20. {R} added 5 + 4 instead of multiplying.",
+      "right": false
+     }
+    },
+    {
+     "id": "catch-d-0033b",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 2,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "add",
+      "a": 2,
+      "b": 4,
+      "claim": 7,
+      "say": "2 + 4 = 7!",
+      "ask": "Is {R} right?",
+      "why": "Count the dots: 2 and 4 more make 6, not 7.",
+      "right": false
+     },
+     "big": {
+      "sub": "packs",
+      "packs": 6,
+      "each": 8,
+      "claim": 48,
+      "say": "6 packs with 8 marbles in each make 48 marbles!",
+      "ask": "Is {R} right?",
+      "why": "Yes! 6 packs of 8 is 6 × 8 = 48.",
+      "right": true
+     }
+    },
+    {
+     "id": "catch-d-0033c",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 3,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "compare",
+      "x": 13,
+      "y": 5,
+      "say": "13 is bigger than 5!",
+      "ask": "Is {R} right?",
+      "why": "Yes! 13 is bigger than 5.",
+      "right": true
+     },
+     "big": {
+      "sub": "time",
+      "start": "3:45",
+      "length": 30,
+      "claim": "3:15",
+      "say": "A show starts at 3:45 and lasts 30 minutes. It ends at 3:15!",
+      "ask": "Is {R} right?",
+      "why": "3:45 plus 30 minutes is 4:15, not 3:15. {R} forgot that 60 minutes make a new hour.",
+      "right": false
+     }
+    }
+   ],
+   "serial": 33,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0034",
+   "date": "2027-01-12",
+   "difficulty": 1.5,
+   "capstone": false,
+   "title": "Makes sense?",
+   "parts": [
+    {
+     "id": "catch-d-0034a",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 0,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "m",
+      "claim": "same",
+      "big": "giraffe",
+      "small": "ant",
+      "names": {
+       "giraffe": "a giraffe",
+       "ant": "an ant"
+      },
+      "ratio": 1000,
+      "panels": [
+       {
+        "big": "giraffe",
+        "small": "ant",
+        "as": "sense"
+       },
+       {
+        "big": "giraffe",
+        "small": "ant",
+        "as": "same"
+       }
+      ],
+      "answer": 0,
+      "say": "A giraffe is as big as an ant!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A giraffe is much bigger than an ant: about 1,000 times as big."
+     },
+     "big": {
+      "dim": "m",
+      "claim": "same",
+      "big": "airplane",
+      "small": "watermelon",
+      "names": {
+       "airplane": "a passenger jet",
+       "watermelon": "a watermelon"
+      },
+      "ratio": 98.75,
+      "panels": [
+       {
+        "big": "airplane",
+        "small": "watermelon",
+        "as": "sense"
+       },
+       {
+        "big": "airplane",
+        "small": "watermelon",
+        "as": "same"
+       }
+      ],
+      "answer": 0,
+      "say": "A passenger jet is as big as a watermelon!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A passenger jet is much bigger than a watermelon: about 99 times as big. A passenger jet: about 130 feet. A watermelon: about 16 inches."
+     }
+    },
+    {
+     "id": "catch-d-0034b",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 1,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "horse",
+      "small": "basketball",
+      "names": {
+       "horse": "a horse",
+       "basketball": "a basketball"
+      },
+      "ratio": 833.33,
+      "panels": [
+       {
+        "big": "horse",
+        "small": "basketball",
+        "as": "sense"
+       },
+       {
+        "big": "horse",
+        "small": "basketball",
+        "as": "same"
+       }
+      ],
+      "answer": 0,
+      "say": "A horse is as heavy as a basketball!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A horse is much heavier than a basketball: as heavy as about 830 of them."
+     },
+     "big": {
+      "dim": "m",
+      "claim": "reverse",
+      "big": "basketball",
+      "small": "ant",
+      "names": {
+       "basketball": "a basketball",
+       "ant": "an ant"
+      },
+      "ratio": 48,
+      "panels": [
+       {
+        "big": "basketball",
+        "small": "ant",
+        "as": "sense"
+       },
+       {
+        "big": "basketball",
+        "small": "ant",
+        "as": "reverse"
+       }
+      ],
+      "answer": 0,
+      "say": "An ant is bigger than a basketball!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A basketball is much bigger than an ant: about 48 times as big. A basketball: about 9 inches. An ant: less than an inch."
+     }
+    },
+    {
+     "id": "catch-d-0034c",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 2,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "m",
+      "claim": "same",
+      "big": "bear",
+      "small": "egg",
+      "names": {
+       "bear": "a bear",
+       "egg": "an egg"
+      },
+      "ratio": 36.67,
+      "panels": [
+       {
+        "big": "bear",
+        "small": "egg",
+        "as": "sense"
+       },
+       {
+        "big": "bear",
+        "small": "egg",
+        "as": "same"
+       }
+      ],
+      "answer": 0,
+      "say": "A bear is as big as an egg!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A bear is much bigger than an egg: about 37 times as big."
+     },
+     "big": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "elephant",
+      "small": "cat",
+      "names": {
+       "elephant": "an elephant",
+       "cat": "a cat"
+      },
+      "ratio": 1333.33,
+      "panels": [
+       {
+        "big": "elephant",
+        "small": "cat",
+        "as": "sense"
+       },
+       {
+        "big": "elephant",
+        "small": "cat",
+        "as": "same"
+       }
+      ],
+      "answer": 0,
+      "say": "An elephant is as heavy as a cat!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! An elephant is much heavier than a cat: as heavy as about 1,300 of them. An elephant: about 6.6 tons. A cat: about 10 pounds."
+     }
+    }
+   ],
+   "serial": 34,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0035",
+   "date": "2027-01-13",
+   "difficulty": 2,
+   "capstone": false,
+   "title": "Real or made-up?",
+   "parts": [
+    {
+     "id": "catch-d-0035a",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 3,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "calf-milk",
+      "real": true,
+      "say": "A baby cow drinks milk from its mother.",
+      "ask": "Is that real, or made-up?",
+      "why": "It's real! A baby cow is called a calf, and it drinks its mother's milk.",
+      "source": {
+       "name": "Wikipedia: Cattle",
+       "url": "https://en.wikipedia.org/wiki/Cattle",
+       "says": "calves suckle"
+      }
+     },
+     "big": {
+      "fact": "babies-fewer-bones",
+      "real": false,
+      "say": "Babies are born with fewer bones than grown-ups have.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! Babies have more bones, about 270. Some join together as they grow.",
+      "source": {
+       "name": "Wikipedia: Human skeleton",
+       "url": "https://en.wikipedia.org/wiki/Human_skeleton",
+       "says": "around 270 bones at birth"
+      }
+     }
+    },
+    {
+     "id": "catch-d-0035b",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 0,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "antarctica-warm",
+      "real": false,
+      "say": "Antarctica is the warmest place on Earth.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! Antarctica is the coldest continent of all.",
+      "source": {
+       "name": "Wikipedia: Antarctica",
+       "url": "https://en.wikipedia.org/wiki/Antarctica",
+       "says": "Antarctica is the coldest, driest, and windiest continent"
+      }
+     },
+     "big": {
+      "fact": "moon-same-side",
+      "real": true,
+      "say": "From Earth, we always see the same side of the Moon.",
+      "ask": "Is that real, or made-up?",
+      "why": "It's real! There is a far side that we never see from here.",
+      "source": {
+       "name": "NASA: Moon facts",
+       "url": "https://science.nasa.gov/moon/facts/",
+       "says": "the hemisphere we never see from Earth"
+      }
+     }
+    },
+    {
+     "id": "catch-d-0035c",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 1,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "camel-fat",
+      "real": true,
+      "say": "A camel's hump is full of fat.",
+      "ask": "Is that real, or made-up?",
+      "why": "It's real! The fat gives the camel energy when there isn't much food.",
+      "source": {
+       "name": "San Diego Zoo: Camel",
+       "url": "https://animals.sandiegozoo.org/animals/camel",
+       "says": "They store fat, not water."
+      }
+     },
+     "big": {
+      "fact": "atacama-rainy",
+      "real": false,
+      "say": "The Atacama Desert in Chile is one of the rainiest places on Earth.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! It's one of the driest places on Earth.",
+      "source": {
+       "name": "Wikipedia: Atacama Desert",
+       "url": "https://en.wikipedia.org/wiki/Atacama_Desert",
+       "says": "driest nonpolar desert in the world"
+      }
+     }
+    }
+   ],
+   "serial": 35,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0036",
+   "date": "2027-01-14",
+   "difficulty": 2.5,
+   "capstone": false,
+   "title": "Spot the made-up picture",
+   "parts": [
+    {
+     "id": "catch-d-0036a",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 2,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "bird-legs",
+      "params": {
+       "feather": "#7ddc8c",
+       "bg": "#e8f4fb"
+      },
+      "answer": 0,
+      "tell": "three legs",
+      "say": "Here are two pictures of a bird. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Count the legs.",
+      "why": "Birds have two legs. One bird has three! Computers can add an extra leg."
+     },
+     "big": {
+      "scene": "cat-tail",
+      "params": {
+       "fur": "#e8d9bf",
+       "bg": "#e8f4fb"
+      },
+      "answer": 0,
+      "tell": "two tails",
+      "say": "Here are two pictures of a cat. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Count the tails.",
+      "why": "One cat has two tails! Computer-made pictures sometimes add an extra part."
+     }
+    },
+    {
+     "id": "catch-d-0036b",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 3,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "house-door",
+      "params": {
+       "wall": "#cfe8ff",
+       "roof": "#7a5233",
+       "door": "#7a5233",
+       "doorLeft": false
+      },
+      "answer": 1,
+      "tell": "a floating door",
+      "say": "Here are two pictures of a house. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Look at the door.",
+      "why": "One door floats up the wall, where nobody could walk through it. A real door reaches the ground."
+     },
+     "big": {
+      "scene": "reflection",
+      "params": {
+       "treeX": 68,
+       "leaves": "#2e9e6b"
+      },
+      "answer": 0,
+      "tell": "a missing reflection",
+      "say": "Here are two pictures of a tree by a pond. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Look in the water.",
+      "why": "Still water shows a reflection. In one picture the tree has no reflection in the pond."
+     }
+    },
+    {
+     "id": "catch-d-0036c",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 0,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "cat-tail",
+      "params": {
+       "fur": "#b8bfcc",
+       "bg": "#e8f4fb"
+      },
+      "answer": 0,
+      "tell": "two tails",
+      "say": "Here are two pictures of a cat. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Count the tails.",
+      "why": "One cat has two tails! Computer-made pictures sometimes add an extra part."
+     },
+     "big": {
+      "scene": "sign",
+      "params": {
+       "word": "PARK",
+       "jumbled": "PRAK",
+       "board": "#4f8cff"
+      },
+      "answer": 0,
+      "tell": "jumbled letters",
+      "say": "Here are two pictures of a sign. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Read the sign.",
+      "why": "One sign’s letters are jumbled. Computer-made pictures often get words wrong."
+     }
+    }
+   ],
+   "serial": 36,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0037",
+   "date": "2027-01-15",
+   "difficulty": 3,
+   "capstone": false,
+   "title": "Real or made-up?",
+   "parts": [
+    {
+     "id": "catch-d-0037a",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 1,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "lightning-again",
+      "real": true,
+      "say": "Lightning can hit the same place more than once.",
+      "ask": "Is that real, or made-up?",
+      "why": "It's real! Tall towers get hit again and again.",
+      "source": {
+       "name": "National Weather Service: Lightning myths",
+       "url": "https://www.weather.gov/safety/lightning-myths",
+       "says": "Lightning often strikes the same place repeatedly"
+      }
+     },
+     "big": {
+      "fact": "seasons-tilt",
+      "real": true,
+      "say": "Earth has seasons because it is tilted.",
+      "ask": "Is that real, or made-up?",
+      "why": "It's real! The part of Earth that leans toward the Sun has summer.",
+      "source": {
+       "name": "NASA Space Place: What causes the seasons?",
+       "url": "https://spaceplace.nasa.gov/seasons/en/",
+       "says": "Earth's tilted axis causes the seasons."
+      }
+     }
+    },
+    {
+     "id": "catch-d-0037b",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 2,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "moon-no-suit",
+      "real": false,
+      "say": "You could breathe on the Moon without a space suit.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! The Moon has almost no air, so astronauts bring their own.",
+      "source": {
+       "name": "Wikipedia: Atmosphere of the Moon",
+       "url": "https://en.wikipedia.org/wiki/Atmosphere_of_the_Moon",
+       "says": "the Moon is considered to be surrounded by vacuum"
+      }
+     },
+     "big": {
+      "fact": "sunlight-day",
+      "real": false,
+      "say": "Sunlight takes a whole day to travel from the Sun to Earth.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! The trip takes about 8 minutes.",
+      "source": {
+       "name": "Wikipedia: Sunlight",
+       "url": "https://en.wikipedia.org/wiki/Sunlight",
+       "says": "Sunlight takes about 8.3 minutes to reach Earth"
+      }
+     }
+    },
+    {
+     "id": "catch-d-0037c",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 3,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "earth-spin-week",
+      "real": false,
+      "say": "The Earth takes a whole week to spin around once.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! The Earth spins around once every day.",
+      "source": {
+       "name": "NASA Space Place: How long is a day?",
+       "url": "https://spaceplace.nasa.gov/days/en/",
+       "says": "Earth 24 hours"
+      }
+     },
+     "big": {
+      "fact": "jupiter-slow-day",
+      "real": false,
+      "say": "Jupiter is huge, so its day is much longer than Earth's.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! Jupiter spins fast. Its day is only about 10 hours.",
+      "source": {
+       "name": "NASA Space Place: How long is a day?",
+       "url": "https://spaceplace.nasa.gov/days/en/",
+       "says": "Jupiter 10 hours"
+      }
+     }
+    }
+   ],
+   "serial": 37,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0038",
+   "date": "2027-01-16",
+   "difficulty": 3.5,
+   "capstone": false,
+   "title": "Spot the made-up picture",
+   "parts": [
+    {
+     "id": "catch-d-0038a",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 0,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "clock",
+      "params": {
+       "hour": 9,
+       "minute": 30,
+       "rim": "#ffc94a",
+       "wall": "#fff6e0"
+      },
+      "answer": 1,
+      "tell": "no hands",
+      "say": "Here are two pictures of a clock. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Look at the clock’s face.",
+      "why": "One clock has no hands, so it can’t tell the time. Computers can draw things that look right but don’t work."
+     },
+     "big": {
+      "scene": "hand",
+      "params": {
+       "skin": "#7a4a2c",
+       "sleeve": "#7ddc8c",
+       "bg": "#f3ecff"
+      },
+      "answer": 1,
+      "tell": "six fingers",
+      "say": "Here are two pictures of a waving hand. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Count the fingers.",
+      "why": "Count the fingers: one hand has six! Computer-made pictures often get hands wrong."
+     }
+    },
+    {
+     "id": "catch-d-0038b",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 1,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "hand",
+      "params": {
+       "skin": "#f6c9a0",
+       "sleeve": "#4f8cff",
+       "bg": "#fff6e0"
+      },
+      "answer": 1,
+      "tell": "six fingers",
+      "say": "Here are two pictures of a waving hand. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Count the fingers.",
+      "why": "Count the fingers: one hand has six! Computer-made pictures often get hands wrong."
+     },
+     "big": {
+      "scene": "clock",
+      "params": {
+       "hour": 4,
+       "minute": 30,
+       "rim": "#ff7a59",
+       "wall": "#e8f4fb"
+      },
+      "answer": 0,
+      "tell": "no hands",
+      "say": "Here are two pictures of a clock. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Look at the clock’s face.",
+      "why": "One clock has no hands, so it can’t tell the time. Computers can draw things that look right but don’t work."
+     }
+    },
+    {
+     "id": "catch-d-0038c",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 2,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "house-door",
+      "params": {
+       "wall": "#ffe3b3",
+       "roof": "#4f8cff",
+       "door": "#7a5233",
+       "doorLeft": false
+      },
+      "answer": 1,
+      "tell": "a floating door",
+      "say": "Here are two pictures of a house. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Look at the door.",
+      "why": "One door floats up the wall, where nobody could walk through it. A real door reaches the ground."
+     },
+     "big": {
+      "scene": "bird-legs",
+      "params": {
+       "feather": "#4f8cff",
+       "bg": "#fff6e0"
+      },
+      "answer": 0,
+      "tell": "three legs",
+      "say": "Here are two pictures of a bird. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Count the legs.",
+      "why": "Birds have two legs. One bird has three! Computers can add an extra leg."
+     }
+    }
+   ],
+   "serial": 38,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0039",
+   "date": "2027-01-17",
+   "difficulty": 4,
+   "capstone": true,
+   "title": "Sunday mix",
+   "parts": [
+    {
+     "id": "catch-d-0039a",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 3,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "rhyme",
+      "w1": "night",
+      "w2": "bite",
+      "say": "Night rhymes with bite!",
+      "ask": "Is {R} right?",
+      "why": "Yes! Night and bite end with the same sound.",
+      "right": true
+     },
+     "big": {
+      "sub": "compare",
+      "x": 59,
+      "y": 95,
+      "say": "59 is bigger than 95!",
+      "ask": "Is {R} right?",
+      "why": "95 is bigger than 59. Look at the tens first: {R} mixed them up.",
+      "right": false
+     }
+    },
+    {
+     "id": "catch-d-0039b",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 0,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "cow",
+      "small": "hummingbird",
+      "names": {
+       "cow": "a cow",
+       "hummingbird": "a hummingbird"
+      },
+      "ratio": 175000,
+      "panels": [
+       {
+        "big": "cow",
+        "small": "hummingbird",
+        "as": "sense"
+       },
+       {
+        "big": "cow",
+        "small": "hummingbird",
+        "as": "same"
+       }
+      ],
+      "answer": 0,
+      "say": "A hummingbird is as heavy as a cow!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A cow is much heavier than a hummingbird: as heavy as about 180,000 of them."
+     },
+     "big": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "horse",
+      "small": "rabbit",
+      "names": {
+       "horse": "a horse",
+       "rabbit": "a rabbit"
+      },
+      "ratio": 250,
+      "panels": [
+       {
+        "big": "horse",
+        "small": "rabbit",
+        "as": "sense"
+       },
+       {
+        "big": "horse",
+        "small": "rabbit",
+        "as": "same"
+       }
+      ],
+      "answer": 0,
+      "say": "A rabbit is as heavy as a horse!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A horse is much heavier than a rabbit: as heavy as about 250 of them. A horse: about 1,100 pounds. A rabbit: about 4 pounds."
+     }
+    },
+    {
+     "id": "catch-d-0039c",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 1,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "polliwog",
+      "real": true,
+      "say": "Another name for a tadpole is a polliwog.",
+      "ask": "Is that real, or made-up?",
+      "why": "It's real! Tadpole and polliwog are two names for a baby frog.",
+      "source": {
+       "name": "Wikipedia: Tadpole",
+       "url": "https://en.wikipedia.org/wiki/Tadpole",
+       "says": "A tadpole or polliwog"
+      }
+     },
+     "big": {
+      "fact": "brain-all",
+      "real": true,
+      "say": "You use much more than ten percent of your brain.",
+      "ask": "Is that real, or made-up?",
+      "why": "It's real! Different parts do different jobs, and you use them all.",
+      "source": {
+       "name": "Scientific American: Do people only use 10 percent of their brains?",
+       "url": "https://www.scientificamerican.com/article/do-people-only-use-10-percent-of-their-brains/",
+       "says": "is so wrong it is almost laughable"
+      }
+     }
+    },
+    {
+     "id": "catch-d-0039d",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 2,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "hand",
+      "params": {
+       "skin": "#f6c9a0",
+       "sleeve": "#7ddc8c",
+       "bg": "#f3ecff"
+      },
+      "answer": 0,
+      "tell": "six fingers",
+      "say": "Here are two pictures of a waving hand. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Count the fingers.",
+      "why": "Count the fingers: one hand has six! Computer-made pictures often get hands wrong."
+     },
+     "big": {
+      "scene": "shadow",
+      "params": {
+       "sunLeft": true,
+       "leaves": "#7ddc8c",
+       "size": 24
+      },
+      "answer": 1,
+      "tell": "a shadow toward the sun",
+      "say": "Here are two pictures of a tree in the sun. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Look at the sun and the shadow.",
+      "why": "A shadow falls away from the sun. In one picture the shadow points toward the sun, which can’t happen."
+     }
+    }
+   ],
+   "serial": 39,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0040",
+   "date": "2027-01-18",
+   "difficulty": 1,
+   "capstone": false,
+   "title": "Is it right?",
+   "parts": [
+    {
+     "id": "catch-d-0040a",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 3,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "count",
+      "item": "star",
+      "n": 3,
+      "claim": 2,
+      "say": "I count 2 stars!",
+      "ask": "Is {R} right?",
+      "why": "Count again: there are 3 stars, not 2. {R} missed one.",
+      "right": false
+     },
+     "big": {
+      "sub": "rhyme",
+      "w1": "more",
+      "w2": "four",
+      "say": "More rhymes with four!",
+      "ask": "Is {R} right?",
+      "why": "Yes! More and four are spelled differently, but they end with the same sound.",
+      "right": true
+     }
+    },
+    {
+     "id": "catch-d-0040b",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 0,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "add",
+      "a": 1,
+      "b": 1,
+      "claim": 1,
+      "say": "1 + 1 = 1!",
+      "ask": "Is {R} right?",
+      "why": "Count the dots: 1 and 1 more make 2, not 1.",
+      "right": false
+     },
+     "big": {
+      "sub": "grid",
+      "item": "cupcake",
+      "rows": 3,
+      "cols": 3,
+      "claim": 9,
+      "say": "There are 3 rows of 3 cupcakes. That's 9 cupcakes in all!",
+      "ask": "Is {R} right?",
+      "why": "Yes! 3 rows of 3 is 3 × 3 = 9.",
+      "right": true
+     }
+    },
+    {
+     "id": "catch-d-0040c",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 1,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "compare",
+      "x": 9,
+      "y": 16,
+      "say": "9 is bigger than 16!",
+      "ask": "Is {R} right?",
+      "why": "Oops! 16 is bigger than 9. {R} mixed up bigger and smaller.",
+      "right": false
+     },
+     "big": {
+      "sub": "packs",
+      "packs": 5,
+      "each": 6,
+      "claim": 11,
+      "say": "5 packs with 6 crayons in each make 11 crayons!",
+      "ask": "Is {R} right?",
+      "why": "5 packs of 6 is 5 × 6 = 30. {R} added instead of multiplying.",
+      "right": false
+     }
+    }
+   ],
+   "serial": 40,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0041",
+   "date": "2027-01-19",
+   "difficulty": 1.5,
+   "capstone": false,
+   "title": "Makes sense?",
+   "parts": [
+    {
+     "id": "catch-d-0041a",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 2,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "basketball",
+      "small": "hummingbird",
+      "names": {
+       "basketball": "a basketball",
+       "hummingbird": "a hummingbird"
+      },
+      "ratio": 150,
+      "panels": [
+       {
+        "big": "basketball",
+        "small": "hummingbird",
+        "as": "sense"
+       },
+       {
+        "big": "basketball",
+        "small": "hummingbird",
+        "as": "same"
+       }
+      ],
+      "answer": 0,
+      "say": "A hummingbird is as heavy as a basketball!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A basketball is much heavier than a hummingbird: as heavy as about 150 of them."
+     },
+     "big": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "airplane",
+      "small": "hippo",
+      "names": {
+       "airplane": "a passenger jet",
+       "hippo": "a hippo"
+      },
+      "ratio": 29.29,
+      "panels": [
+       {
+        "big": "airplane",
+        "small": "hippo",
+        "as": "same"
+       },
+       {
+        "big": "airplane",
+        "small": "hippo",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "A passenger jet is as heavy as a hippo!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A passenger jet is much heavier than a hippo: as heavy as about 29 of them. A passenger jet: about 45 tons. A hippo: about 3,100 pounds."
+     }
+    },
+    {
+     "id": "catch-d-0041b",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 3,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "watermelon",
+      "small": "basketball",
+      "names": {
+       "watermelon": "a watermelon",
+       "basketball": "a basketball"
+      },
+      "ratio": 13.33,
+      "panels": [
+       {
+        "big": "watermelon",
+        "small": "basketball",
+        "as": "sense"
+       },
+       {
+        "big": "watermelon",
+        "small": "basketball",
+        "as": "same"
+       }
+      ],
+      "answer": 0,
+      "say": "A watermelon is as heavy as a basketball!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A watermelon is much heavier than a basketball: as heavy as about 13 of them."
+     },
+     "big": {
+      "dim": "kg",
+      "claim": "reverse",
+      "big": "watermelon",
+      "small": "hummingbird",
+      "names": {
+       "watermelon": "a watermelon",
+       "hummingbird": "a hummingbird"
+      },
+      "ratio": 2000,
+      "panels": [
+       {
+        "big": "watermelon",
+        "small": "hummingbird",
+        "as": "reverse"
+       },
+       {
+        "big": "watermelon",
+        "small": "hummingbird",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "A hummingbird is heavier than a watermelon!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A watermelon is much heavier than a hummingbird: as heavy as about 2,000 of them. A watermelon: about 18 pounds. A hummingbird: less than an ounce."
+     }
+    },
+    {
+     "id": "catch-d-0041c",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 0,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "blue-whale",
+      "small": "mouse",
+      "names": {
+       "blue-whale": "a blue whale",
+       "mouse": "a mouse"
+      },
+      "ratio": 6000000,
+      "panels": [
+       {
+        "big": "blue-whale",
+        "small": "mouse",
+        "as": "same"
+       },
+       {
+        "big": "blue-whale",
+        "small": "mouse",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "A mouse is as heavy as a blue whale!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A blue whale is much heavier than a mouse: as heavy as about 6,000,000 of them."
+     },
+     "big": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "ostrich",
+      "small": "koala",
+      "names": {
+       "ostrich": "an ostrich",
+       "koala": "a koala"
+      },
+      "ratio": 12,
+      "panels": [
+       {
+        "big": "ostrich",
+        "small": "koala",
+        "as": "sense"
+       },
+       {
+        "big": "ostrich",
+        "small": "koala",
+        "as": "same"
+       }
+      ],
+      "answer": 0,
+      "say": "An ostrich is as heavy as a koala!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! An ostrich is much heavier than a koala: as heavy as about 12 of them. An ostrich: about 260 pounds. A koala: about 22 pounds."
+     }
+    }
+   ],
+   "serial": 41,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0042",
+   "date": "2027-01-20",
+   "difficulty": 2,
+   "capstone": false,
+   "title": "Real or made-up?",
+   "parts": [
+    {
+     "id": "catch-d-0042a",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 1,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "ostrich-no-sand",
+      "real": true,
+      "say": "Ostriches don't really hide their heads in the sand.",
+      "ask": "Is that real, or made-up?",
+      "why": "It's real! That's just an old story.",
+      "source": {
+       "name": "San Diego Zoo: Ostrich",
+       "url": "https://animals.sandiegozoo.org/animals/ostrich",
+       "says": "ostriches do not bury their heads in the sand"
+      }
+     },
+     "big": {
+      "fact": "far-side-late",
+      "real": false,
+      "say": "You can see the far side of the Moon from Earth if you stay up late enough.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! The same side of the Moon always faces us. Spacecraft have taken pictures of the far side.",
+      "source": {
+       "name": "NASA: Moon facts",
+       "url": "https://science.nasa.gov/moon/facts/",
+       "says": "the hemisphere we never see from Earth"
+      }
+     }
+    },
+    {
+     "id": "catch-d-0042b",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 2,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "whale-gills",
+      "real": false,
+      "say": "Whales breathe underwater with gills.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! Whales come up for air and breathe through a blowhole.",
+      "source": {
+       "name": "San Diego Zoo: Whale",
+       "url": "https://animals.sandiegozoo.org/animals/whale",
+       "says": "Toothed whales have one blowhole"
+      }
+     },
+     "big": {
+      "fact": "venus-200-days",
+      "real": true,
+      "say": "One day on Venus lasts longer than 200 days on Earth.",
+      "ask": "Is that real, or made-up?",
+      "why": "It's real! Venus turns very slowly. One day there is about 243 Earth days.",
+      "source": {
+       "name": "NASA Space Place: How long is a day?",
+       "url": "https://spaceplace.nasa.gov/days/en/",
+       "says": "Venus 5,832 hours"
+      }
+     }
+    },
+    {
+     "id": "catch-d-0042c",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 3,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "fish-oxygen",
+      "real": true,
+      "say": "Fish get the oxygen they need from water.",
+      "ask": "Is that real, or made-up?",
+      "why": "It's real! Their gills take oxygen out of the water.",
+      "source": {
+       "name": "San Diego Zoo: Fish",
+       "url": "https://animals.sandiegozoo.org/animals/fish",
+       "says": "Take oxygen from water, through their gills"
+      }
+     },
+     "big": {
+      "fact": "tongue-all-over",
+      "real": true,
+      "say": "You can taste sweet things on more than just the tip of your tongue.",
+      "ask": "Is that real, or made-up?",
+      "why": "It's real! The old map with one flavor for each part of the tongue was wrong.",
+      "source": {
+       "name": "Wikipedia: Tongue map",
+       "url": "https://en.wikipedia.org/wiki/Tongue_map",
+       "says": "The myth of the tongue map"
+      }
+     }
+    }
+   ],
+   "serial": 42,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0043",
+   "date": "2027-01-21",
+   "difficulty": 2.5,
+   "capstone": false,
+   "title": "Spot the made-up picture",
+   "parts": [
+    {
+     "id": "catch-d-0043a",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 0,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "clock",
+      "params": {
+       "hour": 2,
+       "minute": 15,
+       "rim": "#5ec2c6",
+       "wall": "#e8f4fb"
+      },
+      "answer": 0,
+      "tell": "no hands",
+      "say": "Here are two pictures of a clock. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Look at the clock’s face.",
+      "why": "One clock has no hands, so it can’t tell the time. Computers can draw things that look right but don’t work."
+     },
+     "big": {
+      "scene": "house-door",
+      "params": {
+       "wall": "#cfe8ff",
+       "roof": "#7a5233",
+       "door": "#7a5233",
+       "doorLeft": true
+      },
+      "answer": 1,
+      "tell": "a floating door",
+      "say": "Here are two pictures of a house. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Look at the door.",
+      "why": "One door floats up the wall, where nobody could walk through it. A real door reaches the ground."
+     }
+    },
+    {
+     "id": "catch-d-0043b",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 1,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "cat-tail",
+      "params": {
+       "fur": "#e8d9bf",
+       "bg": "#fff6e0"
+      },
+      "answer": 0,
+      "tell": "two tails",
+      "say": "Here are two pictures of a cat. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Count the tails.",
+      "why": "One cat has two tails! Computer-made pictures sometimes add an extra part."
+     },
+     "big": {
+      "scene": "cat-tail",
+      "params": {
+       "fur": "#3a3f4b",
+       "bg": "#e8f4fb"
+      },
+      "answer": 0,
+      "tell": "two tails",
+      "say": "Here are two pictures of a cat. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Count the tails.",
+      "why": "One cat has two tails! Computer-made pictures sometimes add an extra part."
+     }
+    },
+    {
+     "id": "catch-d-0043c",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 2,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "bird-legs",
+      "params": {
+       "feather": "#7ddc8c",
+       "bg": "#e8f4fb"
+      },
+      "answer": 0,
+      "tell": "three legs",
+      "say": "Here are two pictures of a bird. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Count the legs.",
+      "why": "Birds have two legs. One bird has three! Computers can add an extra leg."
+     },
+     "big": {
+      "scene": "clock",
+      "params": {
+       "hour": 4,
+       "minute": 30,
+       "rim": "#a78bfa",
+       "wall": "#fff6e0"
+      },
+      "answer": 0,
+      "tell": "no hands",
+      "say": "Here are two pictures of a clock. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Look at the clock’s face.",
+      "why": "One clock has no hands, so it can’t tell the time. Computers can draw things that look right but don’t work."
+     }
+    }
+   ],
+   "serial": 43,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0044",
+   "date": "2027-01-22",
+   "difficulty": 3,
+   "capstone": false,
+   "title": "Is it right?",
+   "parts": [
+    {
+     "id": "catch-d-0044a",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 3,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "rhyme",
+      "w1": "log",
+      "w2": "bee",
+      "say": "Log rhymes with bee!",
+      "ask": "Is {R} right?",
+      "why": "Say them out loud: log, bee. They don't end with the same sound, so they don't rhyme.",
+      "right": false
+     },
+     "big": {
+      "sub": "time",
+      "start": "3:30",
+      "length": 45,
+      "claim": "3:15",
+      "say": "A show starts at 3:30 and lasts 45 minutes. It ends at 3:15!",
+      "ask": "Is {R} right?",
+      "why": "3:30 plus 45 minutes is 4:15, not 3:15. {R} forgot that 60 minutes make a new hour.",
+      "right": false
+     }
+    },
+    {
+     "id": "catch-d-0044b",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 0,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "count",
+      "item": "ball",
+      "n": 9,
+      "claim": 10,
+      "say": "I count 10 balls!",
+      "ask": "Is {R} right?",
+      "why": "Count again: there are 9 balls, not 10. {R} counted one twice.",
+      "right": false
+     },
+     "big": {
+      "sub": "compare",
+      "x": 83,
+      "y": 38,
+      "say": "83 is bigger than 38!",
+      "ask": "Is {R} right?",
+      "why": "Yes! 83 is bigger than 38: look at the tens first.",
+      "right": true
+     }
+    },
+    {
+     "id": "catch-d-0044c",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 1,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "add",
+      "a": 1,
+      "b": 5,
+      "claim": 5,
+      "say": "1 + 5 = 5!",
+      "ask": "Is {R} right?",
+      "why": "Count the dots: 1 and 5 more make 6, not 5.",
+      "right": false
+     },
+     "big": {
+      "sub": "rhyme",
+      "w1": "late",
+      "w2": "plate",
+      "say": "Late rhymes with plate!",
+      "ask": "Is {R} right?",
+      "why": "Yes! Late and plate are spelled differently, but they end with the same sound.",
+      "right": true
+     }
+    }
+   ],
+   "serial": 44,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0045",
+   "date": "2027-01-23",
+   "difficulty": 3.5,
+   "capstone": false,
+   "title": "Real or made-up?",
+   "parts": [
+    {
+     "id": "catch-d-0045a",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 2,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "owl-stiff-neck",
+      "real": false,
+      "say": "Owls can't turn their heads at all.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! Owls can turn their heads very far, much farther than you can.",
+      "source": {
+       "name": "San Diego Zoo: Owl",
+       "url": "https://animals.sandiegozoo.org/animals/owl",
+       "says": "most owls turn their head no more than 270 degrees"
+      }
+     },
+     "big": {
+      "fact": "koala-awake",
+      "real": false,
+      "say": "Koalas are awake almost all day and all night.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! Koalas can sleep as much as 20 hours a day.",
+      "source": {
+       "name": "San Diego Zoo: Koala",
+       "url": "https://animals.sandiegozoo.org/animals/koala",
+       "says": "sleeping as much as 20 hours each day"
+      }
+     }
+    },
+    {
+     "id": "catch-d-0045b",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 3,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "heart-bone",
+      "real": false,
+      "say": "Your heart is made of bone.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! Your heart is a muscle. It squeezes to push blood around your body.",
+      "source": {
+       "name": "Wikipedia: Heart",
+       "url": "https://en.wikipedia.org/wiki/Heart",
+       "says": "The heart is a muscular organ"
+      }
+     },
+     "big": {
+      "fact": "antarctica-wettest",
+      "real": false,
+      "say": "Antarctica is covered in ice because it gets more rain and snow than any other continent.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! Antarctica is the driest continent. The little snow that falls hardly ever melts.",
+      "source": {
+       "name": "Wikipedia: Antarctica",
+       "url": "https://en.wikipedia.org/wiki/Antarctica",
+       "says": "Antarctica is the coldest, driest, and windiest continent"
+      }
+     }
+    },
+    {
+     "id": "catch-d-0045c",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 0,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "eight-legs-ant",
+      "real": true,
+      "say": "A spider has more legs than an ant.",
+      "ask": "Is that real, or made-up?",
+      "why": "It's real! A spider has eight legs. An ant is an insect, so it has six.",
+      "source": {
+       "name": "San Diego Zoo: Spider",
+       "url": "https://animals.sandiegozoo.org/animals/spider",
+       "says": "Spiders have eight legs while insects have six"
+      }
+     },
+     "big": {
+      "fact": "great-wall-hidden",
+      "real": true,
+      "say": "From the Moon, you can't see the Great Wall of China with just your eyes.",
+      "ask": "Is that real, or made-up?",
+      "why": "It's real! The wall is long, but it's much too narrow to see from that far away.",
+      "source": {
+       "name": "Scientific American: Is China's Great Wall visible from space?",
+       "url": "https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/",
+       "says": "Both are false, say astronauts"
+      }
+     }
+    }
+   ],
+   "serial": 45,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0046",
+   "date": "2027-01-24",
+   "difficulty": 4,
+   "capstone": true,
+   "title": "Sunday mix",
+   "parts": [
+    {
+     "id": "catch-d-0046a",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 1,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "compare",
+      "x": 15,
+      "y": 5,
+      "say": "15 is bigger than 5!",
+      "ask": "Is {R} right?",
+      "why": "Yes! 15 is bigger than 5.",
+      "right": true
+     },
+     "big": {
+      "sub": "grid",
+      "item": "flower",
+      "rows": 3,
+      "cols": 3,
+      "claim": 6,
+      "say": "There are 3 rows of 3 flowers. That's 6 flowers in all!",
+      "ask": "Is {R} right?",
+      "why": "3 rows of 3 is 3 × 3 = 9. {R} added 3 + 3 instead of multiplying.",
+      "right": false
+     }
+    },
+    {
+     "id": "catch-d-0046b",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 2,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "m",
+      "claim": "same",
+      "big": "blue-whale",
+      "small": "watermelon",
+      "names": {
+       "blue-whale": "a blue whale",
+       "watermelon": "a watermelon"
+      },
+      "ratio": 75,
+      "panels": [
+       {
+        "big": "blue-whale",
+        "small": "watermelon",
+        "as": "same"
+       },
+       {
+        "big": "blue-whale",
+        "small": "watermelon",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "A watermelon is as big as a blue whale!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A blue whale is much bigger than a watermelon: about 75 times as big."
+     },
+     "big": {
+      "dim": "m",
+      "claim": "same",
+      "big": "cow",
+      "small": "hummingbird",
+      "names": {
+       "cow": "a cow",
+       "hummingbird": "a hummingbird"
+      },
+      "ratio": 26.67,
+      "panels": [
+       {
+        "big": "cow",
+        "small": "hummingbird",
+        "as": "same"
+       },
+       {
+        "big": "cow",
+        "small": "hummingbird",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "A cow is as big as a hummingbird!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A cow is much bigger than a hummingbird: about 27 times as big. A cow: about 7 feet 10 inches. A hummingbird: about 4 inches."
+     }
+    },
+    {
+     "id": "catch-d-0046c",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 3,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "rainbow-climb",
+      "real": false,
+      "say": "A rainbow is solid, so you could climb on it.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! A rainbow is light shining through drops of water. You can't touch it.",
+      "source": {
+       "name": "Wikipedia: Rainbow",
+       "url": "https://en.wikipedia.org/wiki/Rainbow",
+       "says": "dispersion of light in water droplets"
+      }
+     },
+     "big": {
+      "fact": "earth-outweighs-jupiter",
+      "real": false,
+      "say": "Earth has more stuff in it than Jupiter does.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! Jupiter has more than twice as much stuff as all the other planets put together.",
+      "source": {
+       "name": "NASA: Jupiter facts",
+       "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+       "says": "more than twice the combined material of the other bodies in the solar system"
+      }
+     }
+    },
+    {
+     "id": "catch-d-0046d",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 0,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "bird-legs",
+      "params": {
+       "feather": "#7ddc8c",
+       "bg": "#fff6e0"
+      },
+      "answer": 1,
+      "tell": "three legs",
+      "say": "Here are two pictures of a bird. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Count the legs.",
+      "why": "Birds have two legs. One bird has three! Computers can add an extra leg."
+     },
+     "big": {
+      "scene": "bird-legs",
+      "params": {
+       "feather": "#ffc94a",
+       "bg": "#e8f4fb"
+      },
+      "answer": 1,
+      "tell": "three legs",
+      "say": "Here are two pictures of a bird. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Count the legs.",
+      "why": "Birds have two legs. One bird has three! Computers can add an extra leg."
+     }
+    }
+   ],
+   "serial": 46,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0047",
+   "date": "2027-01-25",
+   "difficulty": 1,
+   "capstone": false,
+   "title": "Is it right?",
+   "parts": [
+    {
+     "id": "catch-d-0047a",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 1,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "rhyme",
+      "w1": "bite",
+      "w2": "three",
+      "say": "Bite rhymes with three!",
+      "ask": "Is {R} right?",
+      "why": "Say them out loud: bite, three. They don't end with the same sound, so they don't rhyme.",
+      "right": false
+     },
+     "big": {
+      "sub": "packs",
+      "packs": 4,
+      "each": 4,
+      "claim": 16,
+      "say": "4 packs with 4 stickers in each make 16 stickers!",
+      "ask": "Is {R} right?",
+      "why": "Yes! 4 packs of 4 is 4 × 4 = 16.",
+      "right": true
+     }
+    },
+    {
+     "id": "catch-d-0047b",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 2,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "count",
+      "item": "fish",
+      "n": 8,
+      "claim": 8,
+      "say": "I count 8 fish!",
+      "ask": "Is {R} right?",
+      "why": "Yes! There are 8 fish. {R} counted carefully.",
+      "right": true
+     },
+     "big": {
+      "sub": "time",
+      "start": "1:15",
+      "length": 45,
+      "claim": "1:00",
+      "say": "A show starts at 1:15 and lasts 45 minutes. It ends at 1:00!",
+      "ask": "Is {R} right?",
+      "why": "1:15 plus 45 minutes is 2:00, not 1:00. {R} forgot that 60 minutes make a new hour.",
+      "right": false
+     }
+    },
+    {
+     "id": "catch-d-0047c",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 3,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "add",
+      "a": 1,
+      "b": 4,
+      "claim": 5,
+      "say": "1 + 4 = 5!",
+      "ask": "Is {R} right?",
+      "why": "Yes! 1 and 4 more make 5. Count the dots to check.",
+      "right": true
+     },
+     "big": {
+      "sub": "compare",
+      "x": 61,
+      "y": 16,
+      "say": "61 is bigger than 16!",
+      "ask": "Is {R} right?",
+      "why": "Yes! 61 is bigger than 16: look at the tens first.",
+      "right": true
+     }
+    }
+   ],
+   "serial": 47,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0048",
+   "date": "2027-01-26",
+   "difficulty": 1.5,
+   "capstone": false,
+   "title": "Makes sense?",
+   "parts": [
+    {
+     "id": "catch-d-0048a",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 0,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "cat",
+      "small": "mouse",
+      "names": {
+       "cat": "a cat",
+       "mouse": "a mouse"
+      },
+      "ratio": 225,
+      "panels": [
+       {
+        "big": "cat",
+        "small": "mouse",
+        "as": "same"
+       },
+       {
+        "big": "cat",
+        "small": "mouse",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "A cat is as heavy as a mouse!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A cat is much heavier than a mouse: as heavy as about 230 of them."
+     },
+     "big": {
+      "dim": "m",
+      "claim": "reverse",
+      "big": "horse",
+      "small": "ant",
+      "names": {
+       "horse": "a horse",
+       "ant": "an ant"
+      },
+      "ratio": 480,
+      "panels": [
+       {
+        "big": "horse",
+        "small": "ant",
+        "as": "reverse"
+       },
+       {
+        "big": "horse",
+        "small": "ant",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "An ant is bigger than a horse!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A horse is much bigger than an ant: about 480 times as big. A horse: about 7 feet 10 inches. An ant: less than an inch."
+     }
+    },
+    {
+     "id": "catch-d-0048b",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 1,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "m",
+      "claim": "same",
+      "big": "elephant",
+      "small": "watermelon",
+      "names": {
+       "elephant": "an elephant",
+       "watermelon": "a watermelon"
+      },
+      "ratio": 15,
+      "panels": [
+       {
+        "big": "elephant",
+        "small": "watermelon",
+        "as": "same"
+       },
+       {
+        "big": "elephant",
+        "small": "watermelon",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "An elephant is as big as a watermelon!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! An elephant is much bigger than a watermelon: about 15 times as big."
+     },
+     "big": {
+      "dim": "m",
+      "claim": "reverse",
+      "big": "koala",
+      "small": "ladybug",
+      "names": {
+       "koala": "a koala",
+       "ladybug": "a ladybug"
+      },
+      "ratio": 100,
+      "panels": [
+       {
+        "big": "koala",
+        "small": "ladybug",
+        "as": "reverse"
+       },
+       {
+        "big": "koala",
+        "small": "ladybug",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "A ladybug is bigger than a koala!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A koala is much bigger than a ladybug: about 100 times as big. A koala: about 28 inches. A ladybug: less than an inch."
+     }
+    },
+    {
+     "id": "catch-d-0048c",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 2,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "dog",
+      "small": "egg",
+      "names": {
+       "dog": "a big dog",
+       "egg": "an egg"
+      },
+      "ratio": 535.71,
+      "panels": [
+       {
+        "big": "dog",
+        "small": "egg",
+        "as": "same"
+       },
+       {
+        "big": "dog",
+        "small": "egg",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "A big dog is as heavy as an egg!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A big dog is much heavier than an egg: as heavy as about 540 of them."
+     },
+     "big": {
+      "dim": "m",
+      "claim": "same",
+      "big": "airplane",
+      "small": "pencil",
+      "names": {
+       "airplane": "a passenger jet",
+       "pencil": "a pencil"
+      },
+      "ratio": 207.89,
+      "panels": [
+       {
+        "big": "airplane",
+        "small": "pencil",
+        "as": "same"
+       },
+       {
+        "big": "airplane",
+        "small": "pencil",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "A pencil is as big as a passenger jet!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A passenger jet is much bigger than a pencil: about 210 times as big. A passenger jet: about 130 feet. A pencil: about 7 inches."
+     }
+    }
+   ],
+   "serial": 48,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0049",
+   "date": "2027-01-27",
+   "difficulty": 2,
+   "capstone": false,
+   "title": "Real or made-up?",
+   "parts": [
+    {
+     "id": "catch-d-0049a",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 3,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "bats-see",
+      "real": true,
+      "say": "Bats can see with their eyes.",
+      "ask": "Is that real, or made-up?",
+      "why": "It's real! Bats are not blind.",
+      "source": {
+       "name": "U.S. Geological Survey: Are bats blind?",
+       "url": "https://www.usgs.gov/faqs/are-bats-blind",
+       "says": "No, bats are not blind."
+      }
+     },
+     "big": {
+      "fact": "carrots-no-night-vision",
+      "real": true,
+      "say": "Eating extra carrots won't give you night vision.",
+      "ask": "Is that real, or made-up?",
+      "why": "It's real! Carrots are good for you, but seeing in the dark is just an old story.",
+      "source": {
+       "name": "Wikipedia: Carrot",
+       "url": "https://en.wikipedia.org/wiki/Carrot",
+       "says": "myth that carrots help people see in the dark"
+      }
+     }
+    },
+    {
+     "id": "catch-d-0049b",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 0,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "penguin-wings-swim",
+      "real": true,
+      "say": "Penguins use their wings to swim.",
+      "ask": "Is that real, or made-up?",
+      "why": "It's real! A penguin's wings work like flippers.",
+      "source": {
+       "name": "Monterey Bay Aquarium: African penguin",
+       "url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/african-penguin",
+       "says": "Using wings as flippers and feet as rudders"
+      }
+     },
+     "big": {
+      "fact": "antarctica-windiest",
+      "real": true,
+      "say": "Antarctica is the windiest continent on Earth.",
+      "ask": "Is that real, or made-up?",
+      "why": "It's real! Antarctica is the coldest, the driest and the windiest continent.",
+      "source": {
+       "name": "Wikipedia: Antarctica",
+       "url": "https://en.wikipedia.org/wiki/Antarctica",
+       "says": "Antarctica is the coldest, driest, and windiest continent"
+      }
+     }
+    },
+    {
+     "id": "catch-d-0049c",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 1,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "sun-planet",
+      "real": false,
+      "say": "The Sun is a planet, just like Earth.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! The Sun is a star. Earth is a planet that goes around it.",
+      "source": {
+       "name": "NASA: Sun facts",
+       "url": "https://science.nasa.gov/sun/facts/",
+       "says": "As a star, the Sun"
+      }
+     },
+     "big": {
+      "fact": "elephant-largest",
+      "real": false,
+      "say": "The elephant is the largest animal on Earth.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! Elephants are big, but the blue whale is the largest animal on Earth.",
+      "source": {
+       "name": "NOAA Fisheries: Blue whale",
+       "url": "https://www.fisheries.noaa.gov/species/blue-whale",
+       "says": "The blue whale is the largest animal on Earth."
+      }
+     }
+    }
+   ],
+   "serial": 49,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0050",
+   "date": "2027-01-28",
+   "difficulty": 2.5,
+   "capstone": false,
+   "title": "Spot the made-up picture",
+   "parts": [
+    {
+     "id": "catch-d-0050a",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 2,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "hand",
+      "params": {
+       "skin": "#7a4a2c",
+       "sleeve": "#a78bfa",
+       "bg": "#f3ecff"
+      },
+      "answer": 1,
+      "tell": "six fingers",
+      "say": "Here are two pictures of a waving hand. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Count the fingers.",
+      "why": "Count the fingers: one hand has six! Computer-made pictures often get hands wrong."
+     },
+     "big": {
+      "scene": "hand",
+      "params": {
+       "skin": "#d9a06f",
+       "sleeve": "#4f8cff",
+       "bg": "#f3ecff"
+      },
+      "answer": 0,
+      "tell": "six fingers",
+      "say": "Here are two pictures of a waving hand. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Count the fingers.",
+      "why": "Count the fingers: one hand has six! Computer-made pictures often get hands wrong."
+     }
+    },
+    {
+     "id": "catch-d-0050b",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 3,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "house-door",
+      "params": {
+       "wall": "#e4f5d4",
+       "roof": "#7a5233",
+       "door": "#7a5233",
+       "doorLeft": false
+      },
+      "answer": 1,
+      "tell": "a floating door",
+      "say": "Here are two pictures of a house. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Look at the door.",
+      "why": "One door floats up the wall, where nobody could walk through it. A real door reaches the ground."
+     },
+     "big": {
+      "scene": "sign",
+      "params": {
+       "word": "ZOO",
+       "jumbled": "OZO",
+       "board": "#2e9e6b"
+      },
+      "answer": 0,
+      "tell": "jumbled letters",
+      "say": "Here are two pictures of a sign. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Read the sign.",
+      "why": "One sign’s letters are jumbled. Computer-made pictures often get words wrong."
+     }
+    },
+    {
+     "id": "catch-d-0050c",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 0,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "clock",
+      "params": {
+       "hour": 2,
+       "minute": 0,
+       "rim": "#ffc94a",
+       "wall": "#f1f7e8"
+      },
+      "answer": 1,
+      "tell": "no hands",
+      "say": "Here are two pictures of a clock. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Look at the clock’s face.",
+      "why": "One clock has no hands, so it can’t tell the time. Computers can draw things that look right but don’t work."
+     },
+     "big": {
+      "scene": "shadow",
+      "params": {
+       "sunLeft": false,
+       "leaves": "#4caf50",
+       "size": 23
+      },
+      "answer": 0,
+      "tell": "a shadow toward the sun",
+      "say": "Here are two pictures of a tree in the sun. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Look at the sun and the shadow.",
+      "why": "A shadow falls away from the sun. In one picture the shadow points toward the sun, which can’t happen."
+     }
+    }
+   ],
+   "serial": 50,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0051",
+   "date": "2027-01-29",
+   "difficulty": 3,
+   "capstone": false,
+   "title": "Makes sense?",
+   "parts": [
+    {
+     "id": "catch-d-0051a",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 1,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "blue-whale",
+      "small": "egg",
+      "names": {
+       "blue-whale": "a blue whale",
+       "egg": "an egg"
+      },
+      "ratio": 2142857.14,
+      "panels": [
+       {
+        "big": "blue-whale",
+        "small": "egg",
+        "as": "sense"
+       },
+       {
+        "big": "blue-whale",
+        "small": "egg",
+        "as": "same"
+       }
+      ],
+      "answer": 0,
+      "say": "A blue whale is as heavy as an egg!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A blue whale is much heavier than an egg: as heavy as about 2,100,000 of them."
+     },
+     "big": {
+      "dim": "m",
+      "claim": "same",
+      "big": "hippo",
+      "small": "egg",
+      "names": {
+       "hippo": "a hippo",
+       "egg": "an egg"
+      },
+      "ratio": 66.67,
+      "panels": [
+       {
+        "big": "hippo",
+        "small": "egg",
+        "as": "sense"
+       },
+       {
+        "big": "hippo",
+        "small": "egg",
+        "as": "same"
+       }
+      ],
+      "answer": 0,
+      "say": "An egg is as big as a hippo!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A hippo is much bigger than an egg: about 67 times as big. A hippo: about 13 feet. An egg: about 2 inches."
+     }
+    },
+    {
+     "id": "catch-d-0051b",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 2,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "horse",
+      "small": "dog",
+      "names": {
+       "horse": "a horse",
+       "dog": "a big dog"
+      },
+      "ratio": 16.67,
+      "panels": [
+       {
+        "big": "horse",
+        "small": "dog",
+        "as": "sense"
+       },
+       {
+        "big": "horse",
+        "small": "dog",
+        "as": "same"
+       }
+      ],
+      "answer": 0,
+      "say": "A big dog is as heavy as a horse!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A horse is much heavier than a big dog: as heavy as about 17 of them."
+     },
+     "big": {
+      "dim": "kg",
+      "claim": "reverse",
+      "big": "koala",
+      "small": "hummingbird",
+      "names": {
+       "koala": "a koala",
+       "hummingbird": "a hummingbird"
+      },
+      "ratio": 2500,
+      "panels": [
+       {
+        "big": "koala",
+        "small": "hummingbird",
+        "as": "reverse"
+       },
+       {
+        "big": "koala",
+        "small": "hummingbird",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "A hummingbird is heavier than a koala!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A koala is much heavier than a hummingbird: as heavy as about 2,500 of them. A koala: about 22 pounds. A hummingbird: less than an ounce."
+     }
+    },
+    {
+     "id": "catch-d-0051c",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 3,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "cow",
+      "small": "rabbit",
+      "names": {
+       "cow": "a cow",
+       "rabbit": "a rabbit"
+      },
+      "ratio": 350,
+      "panels": [
+       {
+        "big": "cow",
+        "small": "rabbit",
+        "as": "same"
+       },
+       {
+        "big": "cow",
+        "small": "rabbit",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "A rabbit is as heavy as a cow!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A cow is much heavier than a rabbit: as heavy as about 350 of them."
+     },
+     "big": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "elephant",
+      "small": "dog",
+      "names": {
+       "elephant": "an elephant",
+       "dog": "a big dog"
+      },
+      "ratio": 200,
+      "panels": [
+       {
+        "big": "elephant",
+        "small": "dog",
+        "as": "same"
+       },
+       {
+        "big": "elephant",
+        "small": "dog",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "A big dog is as heavy as an elephant!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! An elephant is much heavier than a big dog: as heavy as about 200 of them. An elephant: about 6.6 tons. A big dog: about 66 pounds."
+     }
+    }
+   ],
+   "serial": 51,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0052",
+   "date": "2027-01-30",
+   "difficulty": 3.5,
+   "capstone": false,
+   "title": "Spot the made-up picture",
+   "parts": [
+    {
+     "id": "catch-d-0052a",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 0,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "cat-tail",
+      "params": {
+       "fur": "#3a3f4b",
+       "bg": "#fff6e0"
+      },
+      "answer": 1,
+      "tell": "two tails",
+      "say": "Here are two pictures of a cat. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Count the tails.",
+      "why": "One cat has two tails! Computer-made pictures sometimes add an extra part."
+     },
+     "big": {
+      "scene": "reflection",
+      "params": {
+       "treeX": 57,
+       "leaves": "#2e9e6b"
+      },
+      "answer": 0,
+      "tell": "a missing reflection",
+      "say": "Here are two pictures of a tree by a pond. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Look in the water.",
+      "why": "Still water shows a reflection. In one picture the tree has no reflection in the pond."
+     }
+    },
+    {
+     "id": "catch-d-0052b",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 1,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "house-door",
+      "params": {
+       "wall": "#ffd6e0",
+       "roof": "#7a5233",
+       "door": "#7a5233",
+       "doorLeft": true
+      },
+      "answer": 0,
+      "tell": "a floating door",
+      "say": "Here are two pictures of a house. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Look at the door.",
+      "why": "One door floats up the wall, where nobody could walk through it. A real door reaches the ground."
+     },
+     "big": {
+      "scene": "house-door",
+      "params": {
+       "wall": "#cfe8ff",
+       "roof": "#7a5233",
+       "door": "#7a5233",
+       "doorLeft": true
+      },
+      "answer": 1,
+      "tell": "a floating door",
+      "say": "Here are two pictures of a house. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Look at the door.",
+      "why": "One door floats up the wall, where nobody could walk through it. A real door reaches the ground."
+     }
+    },
+    {
+     "id": "catch-d-0052c",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 2,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "cat-tail",
+      "params": {
+       "fur": "#e8d9bf",
+       "bg": "#e8f4fb"
+      },
+      "answer": 0,
+      "tell": "two tails",
+      "say": "Here are two pictures of a cat. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Count the tails.",
+      "why": "One cat has two tails! Computer-made pictures sometimes add an extra part."
+     },
+     "big": {
+      "scene": "shadow",
+      "params": {
+       "sunLeft": true,
+       "leaves": "#7ddc8c",
+       "size": 23
+      },
+      "answer": 0,
+      "tell": "a shadow toward the sun",
+      "say": "Here are two pictures of a tree in the sun. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Look at the sun and the shadow.",
+      "why": "A shadow falls away from the sun. In one picture the shadow points toward the sun, which can’t happen."
+     }
+    }
+   ],
+   "serial": 52,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0053",
+   "date": "2027-01-31",
+   "difficulty": 4,
+   "capstone": true,
+   "title": "Sunday mix",
+   "parts": [
+    {
+     "id": "catch-d-0053a",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 3,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "compare",
+      "x": 12,
+      "y": 3,
+      "say": "12 is bigger than 3!",
+      "ask": "Is {R} right?",
+      "why": "Yes! 12 is bigger than 3.",
+      "right": true
+     },
+     "big": {
+      "sub": "rhyme",
+      "w1": "home",
+      "w2": "come",
+      "say": "Home rhymes with come, because they're spelled alike!",
+      "ask": "Is {R} right?",
+      "why": "Say them out loud: home, come. They look alike, but they don't sound alike. Rhymes are about sounds, not letters.",
+      "right": false
+     }
+    },
+    {
+     "id": "catch-d-0053b",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 0,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "m",
+      "claim": "same",
+      "big": "elephant",
+      "small": "pencil",
+      "names": {
+       "elephant": "an elephant",
+       "pencil": "a pencil"
+      },
+      "ratio": 31.58,
+      "panels": [
+       {
+        "big": "elephant",
+        "small": "pencil",
+        "as": "same"
+       },
+       {
+        "big": "elephant",
+        "small": "pencil",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "An elephant is as big as a pencil!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! An elephant is much bigger than a pencil: about 32 times as big."
+     },
+     "big": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "car",
+      "small": "mouse",
+      "names": {
+       "car": "a car",
+       "mouse": "a mouse"
+      },
+      "ratio": 70000,
+      "panels": [
+       {
+        "big": "car",
+        "small": "mouse",
+        "as": "same"
+       },
+       {
+        "big": "car",
+        "small": "mouse",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "A mouse is as heavy as a car!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A car is much heavier than a mouse: as heavy as about 70,000 of them. A car: about 3,100 pounds. A mouse: less than an ounce."
+     }
+    },
+    {
+     "id": "catch-d-0053c",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 1,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "moon-sunlight",
+      "real": true,
+      "say": "The Moon shines because sunlight bounces off it.",
+      "ask": "Is that real, or made-up?",
+      "why": "It's real! Moonlight is really sunlight that bounced off the Moon.",
+      "source": {
+       "name": "NASA: Moon phases",
+       "url": "https://science.nasa.gov/moon/moon-phases/",
+       "says": "is actually reflected sunlight"
+      }
+     },
+     "big": {
+      "fact": "mauna-kea-tallest",
+      "real": true,
+      "say": "Measured from its base to its top, Mauna Kea in Hawaii is taller than Mount Everest.",
+      "ask": "Is that real, or made-up?",
+      "why": "It's real! Most of Mauna Kea is hidden under the ocean. Everest still reaches higher above the sea.",
+      "source": {
+       "name": "NOAA: What is the highest point on Earth?",
+       "url": "https://oceanservice.noaa.gov/facts/highestpoint.html",
+       "says": "That honor belongs to Mauna Kea"
+      }
+     }
+    },
+    {
+     "id": "catch-d-0053d",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 2,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "hand",
+      "params": {
+       "skin": "#ffd9b8",
+       "sleeve": "#e5383b",
+       "bg": "#f3ecff"
+      },
+      "answer": 1,
+      "tell": "six fingers",
+      "say": "Here are two pictures of a waving hand. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Count the fingers.",
+      "why": "Count the fingers: one hand has six! Computer-made pictures often get hands wrong."
+     },
+     "big": {
+      "scene": "clock",
+      "params": {
+       "hour": 8,
+       "minute": 45,
+       "rim": "#a78bfa",
+       "wall": "#fff6e0"
+      },
+      "answer": 0,
+      "tell": "no hands",
+      "say": "Here are two pictures of a clock. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Look at the clock’s face.",
+      "why": "One clock has no hands, so it can’t tell the time. Computers can draw things that look right but don’t work."
+     }
+    }
+   ],
+   "serial": 53,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0054",
+   "date": "2027-02-01",
+   "difficulty": 1,
+   "capstone": false,
+   "title": "Is it right?",
+   "parts": [
+    {
+     "id": "catch-d-0054a",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 3,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "rhyme",
+      "w1": "light",
+      "w2": "sock",
+      "say": "Light rhymes with sock!",
+      "ask": "Is {R} right?",
+      "why": "Say them out loud: light, sock. They don't end with the same sound, so they don't rhyme.",
+      "right": false
+     },
+     "big": {
+      "sub": "grid",
+      "item": "star",
+      "rows": 4,
+      "cols": 3,
+      "claim": 7,
+      "say": "There are 4 rows of 3 stars. That's 7 stars in all!",
+      "ask": "Is {R} right?",
+      "why": "4 rows of 3 is 4 × 3 = 12. {R} added 4 + 3 instead of multiplying.",
+      "right": false
+     }
+    },
+    {
+     "id": "catch-d-0054b",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 0,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "count",
+      "item": "cupcake",
+      "n": 6,
+      "claim": 6,
+      "say": "I count 6 cupcakes!",
+      "ask": "Is {R} right?",
+      "why": "Yes! There are 6 cupcakes. {R} counted carefully.",
+      "right": true
+     },
+     "big": {
+      "sub": "packs",
+      "packs": 5,
+      "each": 6,
+      "claim": 30,
+      "say": "5 packs with 6 marbles in each make 30 marbles!",
+      "ask": "Is {R} right?",
+      "why": "Yes! 5 packs of 6 is 5 × 6 = 30.",
+      "right": true
+     }
+    },
+    {
+     "id": "catch-d-0054c",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 1,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "add",
+      "a": 4,
+      "b": 1,
+      "claim": 6,
+      "say": "4 + 1 = 6!",
+      "ask": "Is {R} right?",
+      "why": "Count the dots: 4 and 1 more make 5, not 6.",
+      "right": false
+     },
+     "big": {
+      "sub": "time",
+      "start": "1:15",
+      "length": 30,
+      "claim": "1:45",
+      "say": "A show starts at 1:15 and lasts 30 minutes. It ends at 1:45!",
+      "ask": "Is {R} right?",
+      "why": "Yes! 1:15 plus 30 minutes is 1:45.",
+      "right": true
+     }
+    }
+   ],
+   "serial": 54,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0055",
+   "date": "2027-02-02",
+   "difficulty": 1.5,
+   "capstone": false,
+   "title": "Makes sense?",
+   "parts": [
+    {
+     "id": "catch-d-0055a",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 2,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "m",
+      "claim": "same",
+      "big": "elephant",
+      "small": "ant",
+      "names": {
+       "elephant": "an elephant",
+       "ant": "an ant"
+      },
+      "ratio": 1200,
+      "panels": [
+       {
+        "big": "elephant",
+        "small": "ant",
+        "as": "same"
+       },
+       {
+        "big": "elephant",
+        "small": "ant",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "An ant is as big as an elephant!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! An elephant is much bigger than an ant: about 1,200 times as big."
+     },
+     "big": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "blue-whale",
+      "small": "bowling-ball",
+      "names": {
+       "blue-whale": "a blue whale",
+       "bowling-ball": "a bowling ball"
+      },
+      "ratio": 17142.86,
+      "panels": [
+       {
+        "big": "blue-whale",
+        "small": "bowling-ball",
+        "as": "same"
+       },
+       {
+        "big": "blue-whale",
+        "small": "bowling-ball",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "A blue whale is as heavy as a bowling ball!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A blue whale is much heavier than a bowling ball: as heavy as about 17,000 of them. A blue whale: about 130 tons. A bowling ball: about 15 pounds."
+     }
+    },
+    {
+     "id": "catch-d-0055b",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 3,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "elephant",
+      "small": "basketball",
+      "names": {
+       "elephant": "an elephant",
+       "basketball": "a basketball"
+      },
+      "ratio": 10000,
+      "panels": [
+       {
+        "big": "elephant",
+        "small": "basketball",
+        "as": "sense"
+       },
+       {
+        "big": "elephant",
+        "small": "basketball",
+        "as": "same"
+       }
+      ],
+      "answer": 0,
+      "say": "An elephant is as heavy as a basketball!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! An elephant is much heavier than a basketball: as heavy as about 10,000 of them."
+     },
+     "big": {
+      "dim": "kg",
+      "claim": "reverse",
+      "big": "airplane",
+      "small": "bowling-ball",
+      "names": {
+       "airplane": "a passenger jet",
+       "bowling-ball": "a bowling ball"
+      },
+      "ratio": 5857.14,
+      "panels": [
+       {
+        "big": "airplane",
+        "small": "bowling-ball",
+        "as": "sense"
+       },
+       {
+        "big": "airplane",
+        "small": "bowling-ball",
+        "as": "reverse"
+       }
+      ],
+      "answer": 0,
+      "say": "A bowling ball is heavier than a passenger jet!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A passenger jet is much heavier than a bowling ball: as heavy as about 5,900 of them. A passenger jet: about 45 tons. A bowling ball: about 15 pounds."
+     }
+    },
+    {
+     "id": "catch-d-0055c",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 0,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "blue-whale",
+      "small": "bear",
+      "names": {
+       "blue-whale": "a blue whale",
+       "bear": "a bear"
+      },
+      "ratio": 400,
+      "panels": [
+       {
+        "big": "blue-whale",
+        "small": "bear",
+        "as": "same"
+       },
+       {
+        "big": "blue-whale",
+        "small": "bear",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "A bear is as heavy as a blue whale!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A blue whale is much heavier than a bear: as heavy as about 400 of them."
+     },
+     "big": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "eiffel-tower",
+      "small": "mouse",
+      "names": {
+       "eiffel-tower": "the Eiffel Tower",
+       "mouse": "a mouse"
+      },
+      "ratio": 505000000,
+      "panels": [
+       {
+        "big": "eiffel-tower",
+        "small": "mouse",
+        "as": "same"
+       },
+       {
+        "big": "eiffel-tower",
+        "small": "mouse",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "The Eiffel Tower is as heavy as a mouse!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! The Eiffel Tower is much heavier than a mouse: as heavy as about 510,000,000 of them. The Eiffel Tower: about 11,000 tons. A mouse: less than an ounce."
+     }
+    }
+   ],
+   "serial": 55,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0056",
+   "date": "2027-02-03",
+   "difficulty": 2,
+   "capstone": false,
+   "title": "Real or made-up?",
+   "parts": [
+    {
+     "id": "catch-d-0056a",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 1,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "arm-no-bones",
+      "real": false,
+      "say": "There are no bones inside your arm.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! Your arm has three long bones.",
+      "source": {
+       "name": "Wikipedia: Arm",
+       "url": "https://en.wikipedia.org/wiki/Arm",
+       "says": "The humerus is one of the three long bones of the arm."
+      }
+     },
+     "big": {
+      "fact": "venus-year-longer",
+      "real": false,
+      "say": "On Venus, a year is much longer than a day.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! Venus spins so slowly that its day is longer than its year.",
+      "source": {
+       "name": "NASA: Venus facts",
+       "url": "https://science.nasa.gov/venus/venus-facts/",
+       "says": "longer even than a Venus year"
+      }
+     }
+    },
+    {
+     "id": "catch-d-0056b",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 2,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "snow-cotton",
+      "real": false,
+      "say": "Snowflakes are made of tiny bits of cotton.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! Snowflakes are made of ice. That's why they melt in your hand.",
+      "source": {
+       "name": "National Snow and Ice Data Center: Snow",
+       "url": "https://nsidc.org/learn/parts-cryosphere/snow",
+       "says": "Once an ice crystal has formed"
+      }
+     },
+     "big": {
+      "fact": "goldfish-months",
+      "real": true,
+      "say": "A goldfish can remember something for months.",
+      "ask": "Is that real, or made-up?",
+      "why": "It's real! The story about a three-second memory is wrong.",
+      "source": {
+       "name": "Wikipedia: Goldfish",
+       "url": "https://en.wikipedia.org/wiki/Goldfish",
+       "says": "Goldfish have a memory span of at least three months"
+      }
+     }
+    },
+    {
+     "id": "catch-d-0056c",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 3,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "carrot-root",
+      "real": true,
+      "say": "A carrot is a root that grows under the ground.",
+      "ask": "Is that real, or made-up?",
+      "why": "It's real! The orange part we eat is the root.",
+      "source": {
+       "name": "Wikipedia: Carrot",
+       "url": "https://en.wikipedia.org/wiki/Carrot",
+       "says": "Root vegetable"
+      }
+     },
+     "big": {
+      "fact": "atlantic-biggest",
+      "real": false,
+      "say": "The Atlantic is the biggest ocean on Earth.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! The Pacific Ocean is the biggest, and the deepest too.",
+      "source": {
+       "name": "NOAA: What is the biggest ocean?",
+       "url": "https://oceanservice.noaa.gov/facts/biggestocean.html",
+       "says": "The Pacific Ocean is the largest and deepest"
+      }
+     }
+    }
+   ],
+   "serial": 56,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0057",
+   "date": "2027-02-04",
+   "difficulty": 2.5,
+   "capstone": false,
+   "title": "Spot the made-up picture",
+   "parts": [
+    {
+     "id": "catch-d-0057a",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 0,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "bird-legs",
+      "params": {
+       "feather": "#7ddc8c",
+       "bg": "#e8f4fb"
+      },
+      "answer": 1,
+      "tell": "three legs",
+      "say": "Here are two pictures of a bird. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Count the legs.",
+      "why": "Birds have two legs. One bird has three! Computers can add an extra leg."
+     },
+     "big": {
+      "scene": "sign",
+      "params": {
+       "word": "BAKERY",
+       "jumbled": "ABEKRY",
+       "board": "#7a5233"
+      },
+      "answer": 0,
+      "tell": "jumbled letters",
+      "say": "Here are two pictures of a sign. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Read the sign.",
+      "why": "One sign’s letters are jumbled. Computer-made pictures often get words wrong."
+     }
+    },
+    {
+     "id": "catch-d-0057b",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 1,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "clock",
+      "params": {
+       "hour": 2,
+       "minute": 0,
+       "rim": "#ffc94a",
+       "wall": "#f1f7e8"
+      },
+      "answer": 0,
+      "tell": "no hands",
+      "say": "Here are two pictures of a clock. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Look at the clock’s face.",
+      "why": "One clock has no hands, so it can’t tell the time. Computers can draw things that look right but don’t work."
+     },
+     "big": {
+      "scene": "hand",
+      "params": {
+       "skin": "#ffd9b8",
+       "sleeve": "#7ddc8c",
+       "bg": "#f3ecff"
+      },
+      "answer": 1,
+      "tell": "six fingers",
+      "say": "Here are two pictures of a waving hand. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Count the fingers.",
+      "why": "Count the fingers: one hand has six! Computer-made pictures often get hands wrong."
+     }
+    },
+    {
+     "id": "catch-d-0057c",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 2,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "clock",
+      "params": {
+       "hour": 4,
+       "minute": 15,
+       "rim": "#5ec2c6",
+       "wall": "#e8f4fb"
+      },
+      "answer": 1,
+      "tell": "no hands",
+      "say": "Here are two pictures of a clock. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Look at the clock’s face.",
+      "why": "One clock has no hands, so it can’t tell the time. Computers can draw things that look right but don’t work."
+     },
+     "big": {
+      "scene": "cat-tail",
+      "params": {
+       "fur": "#3a3f4b",
+       "bg": "#e8f4fb"
+      },
+      "answer": 1,
+      "tell": "two tails",
+      "say": "Here are two pictures of a cat. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Count the tails.",
+      "why": "One cat has two tails! Computer-made pictures sometimes add an extra part."
+     }
+    }
+   ],
+   "serial": 57,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0058",
+   "date": "2027-02-05",
+   "difficulty": 3,
+   "capstone": false,
+   "title": "Is it right?",
+   "parts": [
+    {
+     "id": "catch-d-0058a",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 3,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "compare",
+      "x": 1,
+      "y": 3,
+      "say": "1 is bigger than 3!",
+      "ask": "Is {R} right?",
+      "why": "Oops! 3 is bigger than 1. {R} mixed up bigger and smaller.",
+      "right": false
+     },
+     "big": {
+      "sub": "compare",
+      "x": 28,
+      "y": 82,
+      "say": "28 is bigger than 82!",
+      "ask": "Is {R} right?",
+      "why": "82 is bigger than 28. Look at the tens first: {R} mixed them up.",
+      "right": false
+     }
+    },
+    {
+     "id": "catch-d-0058b",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 0,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "rhyme",
+      "w1": "frog",
+      "w2": "clock",
+      "say": "Frog rhymes with clock!",
+      "ask": "Is {R} right?",
+      "why": "Say them out loud: frog, clock. They don't end with the same sound, so they don't rhyme.",
+      "right": false
+     },
+     "big": {
+      "sub": "rhyme",
+      "w1": "more",
+      "w2": "four",
+      "say": "More rhymes with four!",
+      "ask": "Is {R} right?",
+      "why": "Yes! More and four are spelled differently, but they end with the same sound.",
+      "right": true
+     }
+    },
+    {
+     "id": "catch-d-0058c",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 1,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "count",
+      "item": "fish",
+      "n": 4,
+      "claim": 3,
+      "say": "I count 3 fish!",
+      "ask": "Is {R} right?",
+      "why": "Count again: there are 4 fish, not 3. {R} missed one.",
+      "right": false
+     },
+     "big": {
+      "sub": "grid",
+      "item": "flower",
+      "rows": 4,
+      "cols": 5,
+      "claim": 9,
+      "say": "There are 4 rows of 5 flowers. That's 9 flowers in all!",
+      "ask": "Is {R} right?",
+      "why": "4 rows of 5 is 4 × 5 = 20. {R} added 4 + 5 instead of multiplying.",
+      "right": false
+     }
+    }
+   ],
+   "serial": 58,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0059",
+   "date": "2027-02-06",
+   "difficulty": 3.5,
+   "capstone": false,
+   "title": "Makes sense?",
+   "parts": [
+    {
+     "id": "catch-d-0059a",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 2,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "giraffe",
+      "small": "mouse",
+      "names": {
+       "giraffe": "a giraffe",
+       "mouse": "a mouse"
+      },
+      "ratio": 50000,
+      "panels": [
+       {
+        "big": "giraffe",
+        "small": "mouse",
+        "as": "same"
+       },
+       {
+        "big": "giraffe",
+        "small": "mouse",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "A giraffe is as heavy as a mouse!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A giraffe is much heavier than a mouse: as heavy as about 50,000 of them."
+     },
+     "big": {
+      "dim": "kg",
+      "claim": "reverse",
+      "big": "eiffel-tower",
+      "small": "airplane",
+      "names": {
+       "eiffel-tower": "the Eiffel Tower",
+       "airplane": "a passenger jet"
+      },
+      "ratio": 246.34,
+      "panels": [
+       {
+        "big": "eiffel-tower",
+        "small": "airplane",
+        "as": "sense"
+       },
+       {
+        "big": "eiffel-tower",
+        "small": "airplane",
+        "as": "reverse"
+       }
+      ],
+      "answer": 0,
+      "say": "A passenger jet is heavier than the Eiffel Tower!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! The Eiffel Tower is much heavier than a passenger jet: as heavy as about 250 of them. The Eiffel Tower: about 11,000 tons. A passenger jet: about 45 tons."
+     }
+    },
+    {
+     "id": "catch-d-0059b",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 3,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "m",
+      "claim": "same",
+      "big": "mouse",
+      "small": "ladybug",
+      "names": {
+       "mouse": "a mouse",
+       "ladybug": "a ladybug"
+      },
+      "ratio": 12.86,
+      "panels": [
+       {
+        "big": "mouse",
+        "small": "ladybug",
+        "as": "sense"
+       },
+       {
+        "big": "mouse",
+        "small": "ladybug",
+        "as": "same"
+       }
+      ],
+      "answer": 0,
+      "say": "A ladybug is as big as a mouse!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A mouse is much bigger than a ladybug: about 13 times as big."
+     },
+     "big": {
+      "dim": "kg",
+      "claim": "reverse",
+      "big": "cow",
+      "small": "basketball",
+      "names": {
+       "cow": "a cow",
+       "basketball": "a basketball"
+      },
+      "ratio": 1166.67,
+      "panels": [
+       {
+        "big": "cow",
+        "small": "basketball",
+        "as": "sense"
+       },
+       {
+        "big": "cow",
+        "small": "basketball",
+        "as": "reverse"
+       }
+      ],
+      "answer": 0,
+      "say": "A basketball is heavier than a cow!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A cow is much heavier than a basketball: as heavy as about 1,200 of them. A cow: about 1,500 pounds. A basketball: about 1 pound."
+     }
+    },
+    {
+     "id": "catch-d-0059c",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 0,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "m",
+      "claim": "same",
+      "big": "giraffe",
+      "small": "watermelon",
+      "names": {
+       "giraffe": "a giraffe",
+       "watermelon": "a watermelon"
+      },
+      "ratio": 12.5,
+      "panels": [
+       {
+        "big": "giraffe",
+        "small": "watermelon",
+        "as": "sense"
+       },
+       {
+        "big": "giraffe",
+        "small": "watermelon",
+        "as": "same"
+       }
+      ],
+      "answer": 0,
+      "say": "A giraffe is as big as a watermelon!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A giraffe is much bigger than a watermelon: about 13 times as big."
+     },
+     "big": {
+      "dim": "m",
+      "claim": "reverse",
+      "big": "eiffel-tower",
+      "small": "egg",
+      "names": {
+       "eiffel-tower": "the Eiffel Tower",
+       "egg": "an egg"
+      },
+      "ratio": 5500,
+      "panels": [
+       {
+        "big": "eiffel-tower",
+        "small": "egg",
+        "as": "reverse"
+       },
+       {
+        "big": "eiffel-tower",
+        "small": "egg",
+        "as": "sense"
+       }
+      ],
+      "answer": 1,
+      "say": "An egg is bigger than the Eiffel Tower!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! The Eiffel Tower is much bigger than an egg: about 5,500 times as big. The Eiffel Tower: about 1,100 feet. An egg: about 2 inches."
+     }
+    }
+   ],
+   "serial": 59,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "catch-d-0060",
+   "date": "2027-02-07",
+   "difficulty": 4,
+   "capstone": true,
+   "title": "Sunday mix",
+   "parts": [
+    {
+     "id": "catch-d-0060a",
+     "label": "Is it right?",
+     "concept": "check",
+     "kind": "check",
+     "robot": 1,
+     "moral": "Robots can sound sure and still be wrong. Check for yourself.",
+     "early": {
+      "sub": "add",
+      "a": 1,
+      "b": 1,
+      "claim": 2,
+      "say": "1 + 1 = 2!",
+      "ask": "Is {R} right?",
+      "why": "Yes! 1 and 1 more make 2. Count the dots to check.",
+      "right": true
+     },
+     "big": {
+      "sub": "packs",
+      "packs": 6,
+      "each": 8,
+      "claim": 48,
+      "say": "6 packs with 8 stickers in each make 48 stickers!",
+      "ask": "Is {R} right?",
+      "why": "Yes! 6 packs of 8 is 6 × 8 = 48.",
+      "right": true
+     }
+    },
+    {
+     "id": "catch-d-0060b",
+     "label": "Makes sense?",
+     "concept": "sense",
+     "kind": "sense",
+     "robot": 2,
+     "moral": "If it sounds silly, stop and think about what you already know.",
+     "early": {
+      "dim": "kg",
+      "claim": "same",
+      "big": "watermelon",
+      "small": "egg",
+      "names": {
+       "watermelon": "a watermelon",
+       "egg": "an egg"
+      },
+      "ratio": 142.86,
+      "panels": [
+       {
+        "big": "watermelon",
+        "small": "egg",
+        "as": "sense"
+       },
+       {
+        "big": "watermelon",
+        "small": "egg",
+        "as": "same"
+       }
+      ],
+      "answer": 0,
+      "say": "A watermelon is as heavy as an egg!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! A watermelon is much heavier than an egg: as heavy as about 140 of them."
+     },
+     "big": {
+      "dim": "kg",
+      "claim": "reverse",
+      "big": "ostrich",
+      "small": "rabbit",
+      "names": {
+       "ostrich": "an ostrich",
+       "rabbit": "a rabbit"
+      },
+      "ratio": 60,
+      "panels": [
+       {
+        "big": "ostrich",
+        "small": "rabbit",
+        "as": "sense"
+       },
+       {
+        "big": "ostrich",
+        "small": "rabbit",
+        "as": "reverse"
+       }
+      ],
+      "answer": 0,
+      "say": "A rabbit is heavier than an ostrich!",
+      "ask": "Which picture makes sense?",
+      "why": "That's silly! An ostrich is much heavier than a rabbit: as heavy as about 60 of them. An ostrich: about 260 pounds. A rabbit: about 4 pounds."
+     }
+    },
+    {
+     "id": "catch-d-0060c",
+     "label": "Real or made-up?",
+     "concept": "real",
+     "kind": "real",
+     "robot": 3,
+     "moral": "Robots can mix up true facts and made-up ones. Ask: how do we know?",
+     "early": {
+      "fact": "octopus-one-heart",
+      "real": false,
+      "say": "An octopus has just one heart, like you do.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! An octopus has three hearts.",
+      "source": {
+       "name": "Wikipedia: Octopus",
+       "url": "https://en.wikipedia.org/wiki/Octopus",
+       "says": "They have three hearts"
+      }
+     },
+     "big": {
+      "fact": "tower-safe",
+      "real": false,
+      "say": "Once lightning hits a tower, that tower is safe from lightning forever.",
+      "ask": "Is that real, or made-up?",
+      "why": "Made-up! Lightning often hits the same place again, especially tall things.",
+      "source": {
+       "name": "National Weather Service: Lightning myths",
+       "url": "https://www.weather.gov/safety/lightning-myths",
+       "says": "Lightning often strikes the same place repeatedly"
+      }
+     }
+    },
+    {
+     "id": "catch-d-0060d",
+     "label": "Spot the made-up picture",
+     "concept": "picture",
+     "kind": "picture",
+     "robot": 0,
+     "moral": "Computers can make pictures of things that never happened. Look closely.",
+     "early": {
+      "scene": "hand",
+      "params": {
+       "skin": "#ffd9b8",
+       "sleeve": "#a78bfa",
+       "bg": "#e8f4fb"
+      },
+      "answer": 1,
+      "tell": "six fingers",
+      "say": "Here are two pictures of a waving hand. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Count the fingers.",
+      "why": "Count the fingers: one hand has six! Computer-made pictures often get hands wrong."
+     },
+     "big": {
+      "scene": "reflection",
+      "params": {
+       "treeX": 55,
+       "leaves": "#2e9e6b"
+      },
+      "answer": 1,
+      "tell": "a missing reflection",
+      "say": "Here are two pictures of a tree by a pond. A computer made one of them!",
+      "ask": "Which one did a computer make?",
+      "hint": "Look in the water.",
+      "why": "Still water shows a reflection. In one picture the tree has no reflection in the pond."
+     }
+    }
+   ],
+   "serial": 60,
+   "puzzleVersion": 1
   }
  ],
  "unlimited": [
